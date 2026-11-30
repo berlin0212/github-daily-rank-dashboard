@@ -54,14 +54,14 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "totalStars": "8.9k",
       "dailyGrowth": "463",
-      "description": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
     },
     {
       "rank": 8,
       "name": "intel/intel-one-mono",
       "url": "https://github.com/intel/intel-one-mono",
-      "totalStars": "10.7k",
-      "dailyGrowth": "427",
+      "totalStars": "11.1k",
+      "dailyGrowth": "365",
       "description": "Intel One Mono 字体库"
     },
     {
@@ -83,65 +83,65 @@
   ],
   "hackerNews": [
     {
-      "title": "凯马特购物者请注意——商店 PA 播放音乐",
-      "originalTitle": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "score": 244
+      "title": "数独的隐藏规则",
+      "originalTitle": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "score": 222
     },
     {
-      "title": "FP64 满足您的需求，INT8 满足您的需求，FP4/6/8 满足您的所有需求",
-      "originalTitle": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "url": "https://arxiv.org/abs/2609.37693",
-      "score": 27
-    },
-    {
-      "title": "在它自己的游戏中击败浮点：Posit Arithmetic [pdf]",
-      "originalTitle": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-      "score": 42
-    },
-    {
-      "title": "拒绝让自己的小玩意死去的人",
-      "originalTitle": "People who refuse to let their gadgets die",
-      "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
-      "score": 46
-    },
-    {
-      "title": "了解到底发生了什么很重要",
-      "originalTitle": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "score": 356
-    },
-    {
-      "title": "优化 Rustc 的下一个特征求解器",
-      "originalTitle": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "score": 99
-    },
-    {
-      "title": "Show HN：我做了一个 SFO 的小型实时复制品",
-      "originalTitle": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "score": 453
-    },
-    {
-      "title": "服务器机房里的大象：> 50% 的 WordPress 网站运行 PHP，Jan 已停产",
-      "originalTitle": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "title": "2026 年 Rust 分配器的状态：稳定",
+      "originalTitle": "The state of Rust allocators in 2026: stabilised",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
       "score": 89
     },
     {
-      "title": "PocketBase 已从 GitHub 上移出",
-      "originalTitle": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "score": 300
+      "title": "后量子加密的采用",
+      "originalTitle": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "score": 266
     },
     {
-      "title": "吉他英雄，但手铃",
-      "originalTitle": "Guitar Hero, but for Hand Bells",
-      "url": "https://dingdonghero.com",
-      "score": 28
+      "title": "克劳德和我找到了一颗矮行星候选者",
+      "originalTitle": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "score": 356
+    },
+    {
+      "title": "如果您希望故障转移正常工作，请经常使用它",
+      "originalTitle": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "score": 405
+    },
+    {
+      "title": "自托管软件开发工厂",
+      "originalTitle": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "score": 183
+    },
+    {
+      "title": "那么，Lean 中的数值计算速度有多快？",
+      "originalTitle": "So, how fast is numerical computation in Lean?",
+      "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
+      "score": 15
+    },
+    {
+      "title": "Ozempic 间接提高生育能力，导致意外怀孕",
+      "originalTitle": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "score": 221
+    },
+    {
+      "title": "蓝藻可以适应模拟的火星条件",
+      "originalTitle": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "score": 96
+    },
+    {
+      "title": "近 2B 凭证暴露在可公开访问的数据库中",
+      "originalTitle": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "score": 244
     }
   ],
-  "updateTime": "11/29/2026, 8:30:13 AM"
+  "updateTime": "11/30/2026, 9:39:06 AM"
 }
