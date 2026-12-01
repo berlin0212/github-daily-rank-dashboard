@@ -54,7 +54,7 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "totalStars": "8.9k",
       "dailyGrowth": "463",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+      "description": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
     },
     {
       "rank": 8,
@@ -83,65 +83,65 @@
   ],
   "hackerNews": [
     {
-      "title": "数独的隐藏规则",
-      "originalTitle": "Sudoku's Hidden Rule",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "score": 222
+      "title": "代码 2026 的到来",
+      "originalTitle": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "score": 504
     },
     {
-      "title": "2026 年 Rust 分配器的状态：稳定",
-      "originalTitle": "The state of Rust allocators in 2026: stabilised",
-      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-      "score": 89
+      "title": "假冒 Meta Ads Manager 应用程序通过了 App Store 审核；两个作为苹果的顶级广告",
+      "originalTitle": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "score": 259
     },
     {
-      "title": "后量子加密的采用",
-      "originalTitle": "Post-quantum encryption adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
-      "score": 266
+      "title": "Micromorts——想象你在日常活动中死亡的可能性",
+      "originalTitle": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "score": 137
     },
     {
-      "title": "克劳德和我找到了一颗矮行星候选者",
-      "originalTitle": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "score": 356
+      "title": "密码末日",
+      "originalTitle": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "score": 105
     },
     {
-      "title": "如果您希望故障转移正常工作，请经常使用它",
-      "originalTitle": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "score": 405
+      "title": "目标不起作用。依靠你的价值观",
+      "originalTitle": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "score": 240
     },
     {
-      "title": "自托管软件开发工厂",
-      "originalTitle": "Self-hosted software development factory",
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "score": 183
+      "title": "罗尔德·达尔对神经外科的贡献：韦德-达尔-蒂尔分流术",
+      "originalTitle": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+      "score": 74
     },
     {
-      "title": "那么，Lean 中的数值计算速度有多快？",
-      "originalTitle": "So, how fast is numerical computation in Lean?",
-      "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
-      "score": 15
+      "title": "Show HN：用于润色编码代理编写的文本的 GUI",
+      "originalTitle": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "score": 146
     },
     {
-      "title": "Ozempic 间接提高生育能力，导致意外怀孕",
-      "originalTitle": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-      "url": "https://health.clevelandclinic.org/ozempic-babies",
-      "score": 221
+      "title": "鲍勃的公司",
+      "originalTitle": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "score": 408
     },
     {
-      "title": "蓝藻可以适应模拟的火星条件",
-      "originalTitle": "Cyanobacterium can adapt to simulated Martian conditions",
-      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "score": 96
+      "title": "对 Anthropic 在格密码学方面的发现的初步评估",
+      "originalTitle": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "score": 766
     },
     {
-      "title": "近 2B 凭证暴露在可公开访问的数据库中",
-      "originalTitle": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "score": 244
+      "title": "百思买 (Best Buy) 将 4K 超高清光盘重新摆上商店货架",
+      "originalTitle": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "score": 619
     }
   ],
-  "updateTime": "11/30/2026, 9:39:06 AM"
+  "updateTime": "12/1/2026, 5:10:36 PM"
 }
