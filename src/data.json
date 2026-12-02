@@ -4,144 +4,144 @@
       "rank": 1,
       "name": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "totalStars": "5.5k",
-      "dailyGrowth": "1679",
+      "totalStars": "8k",
+      "dailyGrowth": "2591",
       "description": "GTA VI 可以在 PC 上运行吗？社区重新编译和模拟工作的实时跟踪器，每天更新。"
     },
     {
       "rank": 2,
-      "name": "Marvisak/VIctory",
-      "url": "https://github.com/Marvisak/VIctory",
-      "totalStars": "13.2k",
-      "dailyGrowth": "759",
-      "description": "尝试在PC上运行GTA VI"
-    },
-    {
-      "rank": 3,
-      "name": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "totalStars": "16.8k",
-      "dailyGrowth": "756",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
-    },
-    {
-      "rank": 4,
-      "name": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "totalStars": "8.4k",
-      "dailyGrowth": "632",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
-    },
-    {
-      "rank": 5,
       "name": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "totalStars": "10.1k",
-      "dailyGrowth": "567",
+      "totalStars": "12.6k",
+      "dailyGrowth": "2439",
       "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。"
     },
     {
+      "rank": 3,
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "totalStars": "4.5k",
+      "dailyGrowth": "2362",
+      "description": "Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从头开始的 Mini-GPT 训练器，采用 100% 纯 x86-64 NASM 组件。零 C、零 libc、零依赖。"
+    },
+    {
+      "rank": 4,
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "totalStars": "4.5k",
+      "dailyGrowth": "2290",
+      "description": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
+    },
+    {
+      "rank": 5,
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "totalStars": "15.2k",
+      "dailyGrowth": "1985",
+      "description": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
+    },
+    {
       "rank": 6,
-      "name": "superdesigndev/treg",
-      "url": "https://github.com/superdesigndev/treg",
-      "totalStars": "9.5k",
-      "dailyGrowth": "557",
-      "description": "用于代理工具的 OpenRouter。在此加入社区：https://discord.gg/6mQYYfFMAn"
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "totalStars": "10.4k",
+      "dailyGrowth": "1915",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     },
     {
       "rank": 7,
-      "name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "totalStars": "8.9k",
-      "dailyGrowth": "463",
-      "description": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "totalStars": "4.5k",
+      "dailyGrowth": "1872",
+      "description": "iOS配件级定位模拟器(iAP2 / MFi-v3 / NMEA)"
     },
     {
       "rank": 8,
-      "name": "intel/intel-one-mono",
-      "url": "https://github.com/intel/intel-one-mono",
-      "totalStars": "11.1k",
-      "dailyGrowth": "365",
-      "description": "Intel One Mono 字体库"
+      "name": "ubiquitarianism/leonida",
+      "url": "https://github.com/ubiquitarianism/leonida",
+      "totalStars": "4.2k",
+      "dailyGrowth": "1694",
+      "description": "Leonida 的延续，GTA VI 的 Xbox > PC 端口界面"
     },
     {
       "rank": 9,
-      "name": "AFK-surf/xnulinux",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "totalStars": "4.2k",
-      "dailyGrowth": "342",
-      "description": "XNU 作为 Linux 内的可加载内核模块（arm64 Linux 的 macOS 个性）"
+      "name": "tailscale/tailcat",
+      "url": "https://github.com/tailscale/tailcat",
+      "totalStars": "11.3k",
+      "dailyGrowth": "1111",
+      "description": "类似于 netcat，但通过 Tailscale 的数据平面，没有 Tailscale 的控制平面"
     },
     {
       "rank": 10,
-      "name": "xcl-dev/xcl",
-      "url": "https://github.com/xcl-dev/xcl",
-      "totalStars": "8.6k",
-      "dailyGrowth": "312",
-      "description": "适用于 Windows 的 Xbox 系列兼容层 - 本地运行控制台游戏代码，重新实现控制台系统库并将 RDNA2 着色器重新编译为 DXIL"
+      "name": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "totalStars": "5.3k",
+      "dailyGrowth": "1091",
+      "description": "不要用 Rust 重写它。重写缓慢的 5%：分析您的应用程序，使用编码代理移植热门功能，证明它们的行为相同。 Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。"
     }
   ],
   "hackerNews": [
     {
-      "title": "代码 2026 的到来",
-      "originalTitle": "Advent of Code 2026",
-      "url": "https://adventofcode.com/2026",
-      "score": 504
+      "title": "后量子 WireGuard、WireGuard v2、正在进行的 AI 发现等等",
+      "originalTitle": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "score": 166
     },
     {
-      "title": "假冒 Meta Ads Manager 应用程序通过了 App Store 审核；两个作为苹果的顶级广告",
-      "originalTitle": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-      "score": 259
+      "title": "美国国家安全局建议立即过渡到后量子密码学",
+      "originalTitle": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "score": 1376
     },
     {
-      "title": "Micromorts——想象你在日常活动中死亡的可能性",
-      "originalTitle": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "url": "https://hugo0.com/micromorts",
-      "score": 137
+      "title": "如何看待美国国家安全局的建议",
+      "originalTitle": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "score": 341
     },
     {
-      "title": "密码末日",
-      "originalTitle": "Cryptopocalypse",
-      "url": "https://www.argmin.net/p/cryptopocalypse",
-      "score": 105
+      "title": "自由网络开发的终结",
+      "originalTitle": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "score": 245
     },
     {
-      "title": "目标不起作用。依靠你的价值观",
-      "originalTitle": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
-      "score": 240
+      "title": "Anthropic 和 OpenAI 应该公开他们的秘密内部模型",
+      "originalTitle": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "score": 317
     },
     {
-      "title": "罗尔德·达尔对神经外科的贡献：韦德-达尔-蒂尔分流术",
-      "originalTitle": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-      "score": 74
+      "title": "OpenSSH 后量子密码学",
+      "originalTitle": "OpenSSH Post-Quantum Cryptography",
+      "url": "https://www.openssh.org/pq.html",
+      "score": 94
     },
     {
-      "title": "Show HN：用于润色编码代理编写的文本的 GUI",
-      "originalTitle": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
-      "score": 146
+      "title": "琥珀眼：接近顶级游戏水平的杀戮尖塔引擎",
+      "originalTitle": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "score": 134
     },
     {
-      "title": "鲍勃的公司",
-      "originalTitle": "Bob's Company",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "score": 408
+      "title": "Zig 得到改进的浮点解析器/格式化程序",
+      "originalTitle": "Zig gets improved float parser/formatter",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "score": 125
     },
     {
-      "title": "对 Anthropic 在格密码学方面的发现的初步评估",
-      "originalTitle": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "score": 766
+      "title": "密歇根左转是减少左转碰撞事故的巧妙高速公路解决方案",
+      "originalTitle": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "score": 46
     },
     {
-      "title": "百思买 (Best Buy) 将 4K 超高清光盘重新摆上商店货架",
-      "originalTitle": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-      "score": 619
+      "title": "Nvidia 与 SpaceX 合作将数据中心发射到太空",
+      "originalTitle": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "score": 216
     }
   ],
-  "updateTime": "12/1/2026, 5:10:36 PM"
+  "updateTime": "12/2/2026, 10:33:21 PM"
 }
