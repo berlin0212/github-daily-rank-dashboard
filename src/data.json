@@ -2,146 +2,146 @@
   "githubRank": [
     {
       "rank": 1,
-      "name": "4lwayz/portwatch-vi",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "totalStars": "8k",
-      "dailyGrowth": "2591",
-      "description": "GTA VI 可以在 PC 上运行吗？社区重新编译和模拟工作的实时跟踪器，每天更新。"
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "totalStars": "6.2k",
+      "dailyGrowth": "769",
+      "description": ""
     },
     {
       "rank": 2,
-      "name": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "totalStars": "12.6k",
-      "dailyGrowth": "2439",
-      "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。"
-    },
-    {
-      "rank": 3,
       "name": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "totalStars": "4.5k",
-      "dailyGrowth": "2362",
+      "totalStars": "5.5k",
+      "dailyGrowth": "656",
       "description": "Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从头开始的 Mini-GPT 训练器，采用 100% 纯 x86-64 NASM 组件。零 C、零 libc、零依赖。"
     },
     {
-      "rank": 4,
-      "name": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "totalStars": "4.5k",
-      "dailyGrowth": "2290",
-      "description": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
-    },
-    {
-      "rank": 5,
-      "name": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "totalStars": "15.2k",
-      "dailyGrowth": "1985",
-      "description": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
-    },
-    {
-      "rank": 6,
+      "rank": 3,
       "name": "kunkundi/crossdesk",
       "url": "https://github.com/kunkundi/crossdesk",
-      "totalStars": "10.4k",
-      "dailyGrowth": "1915",
+      "totalStars": "11.4k",
+      "dailyGrowth": "460",
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     },
     {
+      "rank": 4,
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "totalStars": "16.1k",
+      "dailyGrowth": "431",
+      "description": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
+    },
+    {
+      "rank": 5,
+      "name": "AFK-surf/xnulinux",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "totalStars": "5.4k",
+      "dailyGrowth": "388",
+      "description": "XNU 作为 Linux 内的可加载内核模块（arm64 Linux 的 macOS 个性）"
+    },
+    {
+      "rank": 6,
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "totalStars": "13.4k",
+      "dailyGrowth": "381",
+      "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
+    },
+    {
       "rank": 7,
-      "name": "Reukix/Reloc",
-      "url": "https://github.com/Reukix/Reloc",
-      "totalStars": "4.5k",
-      "dailyGrowth": "1872",
-      "description": "iOS配件级定位模拟器(iAP2 / MFi-v3 / NMEA)"
+      "name": "patch-gg/pixelfx",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "totalStars": "10.9k",
+      "dailyGrowth": "340",
+      "description": "244 个像素艺术效果，每一个都是一小段代码。加上克劳德代码技能来创造你自己的。"
     },
     {
       "rank": 8,
-      "name": "ubiquitarianism/leonida",
-      "url": "https://github.com/ubiquitarianism/leonida",
-      "totalStars": "4.2k",
-      "dailyGrowth": "1694",
-      "description": "Leonida 的延续，GTA VI 的 Xbox > PC 端口界面"
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "totalStars": "4.3k",
+      "dailyGrowth": "316",
+      "description": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
     },
     {
       "rank": 9,
-      "name": "tailscale/tailcat",
-      "url": "https://github.com/tailscale/tailcat",
-      "totalStars": "11.3k",
-      "dailyGrowth": "1111",
-      "description": "类似于 netcat，但通过 Tailscale 的数据平面，没有 Tailscale 的控制平面"
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "totalStars": "5.2k",
+      "dailyGrowth": "301",
+      "description": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
     },
     {
       "rank": 10,
       "name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "totalStars": "5.3k",
-      "dailyGrowth": "1091",
+      "totalStars": "5.7k",
+      "dailyGrowth": "214",
       "description": "不要用 Rust 重写它。重写缓慢的 5%：分析您的应用程序，使用编码代理移植热门功能，证明它们的行为相同。 Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。"
     }
   ],
   "hackerNews": [
     {
-      "title": "后量子 WireGuard、WireGuard v2、正在进行的 AI 发现等等",
-      "originalTitle": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "score": 166
+      "title": "尼克斯操作系统 26.11",
+      "originalTitle": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "score": 384
     },
     {
-      "title": "美国国家安全局建议立即过渡到后量子密码学",
-      "originalTitle": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "score": 1376
+      "title": "一台 RTX 4090 上未经修改的 748B DeepSeek-v4.1-Flash",
+      "originalTitle": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "score": 191
     },
     {
-      "title": "如何看待美国国家安全局的建议",
-      "originalTitle": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "score": 341
+      "title": "开放重量模型落后了多远？",
+      "originalTitle": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "score": 511
     },
     {
-      "title": "自由网络开发的终结",
-      "originalTitle": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "score": 245
+      "title": "雷克斯现在可供所有人使用",
+      "originalTitle": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "score": 638
     },
     {
-      "title": "Anthropic 和 OpenAI 应该公开他们的秘密内部模型",
-      "originalTitle": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "score": 317
+      "title": "Tailscale v1.106 中的后量子密钥交换",
+      "originalTitle": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "score": 308
     },
     {
-      "title": "OpenSSH 后量子密码学",
-      "originalTitle": "OpenSSH Post-Quantum Cryptography",
-      "url": "https://www.openssh.org/pq.html",
-      "score": 94
+      "title": "macOS 27.3：新的“辅助功能”权限警告",
+      "originalTitle": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "score": 215
     },
     {
-      "title": "琥珀眼：接近顶级游戏水平的杀戮尖塔引擎",
-      "originalTitle": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "score": 134
+      "title": "Cloudflare 将在 2027 年完全后量子",
+      "originalTitle": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "score": 759
     },
     {
-      "title": "Zig 得到改进的浮点解析器/格式化程序",
-      "originalTitle": "Zig gets improved float parser/formatter",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "score": 125
+      "title": "Laravel 的 COBOL",
+      "originalTitle": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "score": 378
     },
     {
-      "title": "密歇根左转是减少左转碰撞事故的巧妙高速公路解决方案",
-      "originalTitle": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
-      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
-      "score": 46
+      "title": "Prelude 9B 开放欧款",
+      "originalTitle": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "score": 812
     },
     {
-      "title": "Nvidia 与 SpaceX 合作将数据中心发射到太空",
-      "originalTitle": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "score": 216
+      "title": "MiniMax-M4，一种开放权重、原生多模态专家混合模型",
+      "originalTitle": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "score": 408
     }
   ],
-  "updateTime": "12/2/2026, 10:33:21 PM"
+  "updateTime": "12/4/2026, 1:53:04 AM"
 }
