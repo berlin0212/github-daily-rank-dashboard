@@ -2,146 +2,146 @@
   "githubRank": [
     {
       "rank": 1,
-      "name": "QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "totalStars": "6.2k",
-      "dailyGrowth": "769",
-      "description": ""
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "totalStars": "7.4k",
+      "dailyGrowth": "2532",
+      "description": "为 AI 代理构建的无头 Blender 的 1.2 MB 纯 Rust 重写 — 3D B-rep 建模引擎、CLI 和 MCP 服务器"
     },
     {
       "rank": 2,
-      "name": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "totalStars": "5.5k",
-      "dailyGrowth": "656",
-      "description": "Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从头开始的 Mini-GPT 训练器，采用 100% 纯 x86-64 NASM 组件。零 C、零 libc、零依赖。"
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "totalStars": "3.1k",
+      "dailyGrowth": "926",
+      "description": "在 Windows 桌面上运行 macOS 应用程序，并具有后台运行时和集成的应用程序窗口。"
     },
     {
       "rank": 3,
-      "name": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "totalStars": "11.4k",
-      "dailyGrowth": "460",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
-    },
-    {
-      "rank": 4,
-      "name": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "totalStars": "16.1k",
-      "dailyGrowth": "431",
-      "description": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
-    },
-    {
-      "rank": 5,
-      "name": "AFK-surf/xnulinux",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "totalStars": "5.4k",
-      "dailyGrowth": "388",
-      "description": "XNU 作为 Linux 内的可加载内核模块（arm64 Linux 的 macOS 个性）"
-    },
-    {
-      "rank": 6,
       "name": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "totalStars": "13.4k",
-      "dailyGrowth": "381",
+      "totalStars": "13.9k",
+      "dailyGrowth": "474",
       "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
     },
     {
+      "rank": 4,
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "totalStars": "6.6k",
+      "dailyGrowth": "393",
+      "description": ""
+    },
+    {
+      "rank": 5,
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "totalStars": "16.4k",
+      "dailyGrowth": "372",
+      "description": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
+    },
+    {
+      "rank": 6,
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "totalStars": "5.8k",
+      "dailyGrowth": "294",
+      "description": "Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从头开始的 Mini-GPT 训练器，采用 100% 纯 x86-64 NASM 组件。零 C、零 libc、零依赖。"
+    },
+    {
       "rank": 7,
-      "name": "patch-gg/pixelfx",
-      "url": "https://github.com/patch-gg/pixelfx",
-      "totalStars": "10.9k",
-      "dailyGrowth": "340",
-      "description": "244 个像素艺术效果，每一个都是一小段代码。加上克劳德代码技能来创造你自己的。"
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "totalStars": "11.6k",
+      "dailyGrowth": "266",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     },
     {
       "rank": 8,
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "totalStars": "4.3k",
-      "dailyGrowth": "316",
-      "description": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "totalStars": "2.3k",
+      "dailyGrowth": "263",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
     },
     {
       "rank": 9,
-      "name": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "totalStars": "5.2k",
-      "dailyGrowth": "301",
-      "description": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
+      "name": "patch-gg/pixelfx",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "totalStars": "11.1k",
+      "dailyGrowth": "251",
+      "description": "244 个像素艺术效果，每一个都是一小段代码。加上克劳德代码技能来创造你自己的。"
     },
     {
       "rank": 10,
-      "name": "EL4CTEO/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "totalStars": "5.7k",
-      "dailyGrowth": "214",
-      "description": "不要用 Rust 重写它。重写缓慢的 5%：分析您的应用程序，使用编码代理移植热门功能，证明它们的行为相同。 Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。"
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "totalStars": "5.4k",
+      "dailyGrowth": "242",
+      "description": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
     }
   ],
   "hackerNews": [
     {
-      "title": "尼克斯操作系统 26.11",
-      "originalTitle": "NixOS 26.11",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "score": 384
+      "title": "无需我询问，我的 OpenAI Dot 就有了发现",
+      "originalTitle": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "score": 537
     },
     {
-      "title": "一台 RTX 4090 上未经修改的 748B DeepSeek-v4.1-Flash",
-      "originalTitle": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "score": 191
+      "title": "Google Play Integrity 禁止替代操作系统",
+      "originalTitle": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "score": 49
     },
     {
-      "title": "开放重量模型落后了多远？",
-      "originalTitle": "How Far Behind Are Open-Weight Models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "score": 511
+      "title": "BetterSPICE 是一款免费的开源 SPICE 电路模拟器",
+      "originalTitle": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "score": 83
     },
     {
-      "title": "雷克斯现在可供所有人使用",
-      "originalTitle": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "score": 638
+      "title": "当我为 Git 和 SSH 启用 PQC 时出现了什么问题",
+      "originalTitle": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "score": 83
     },
     {
-      "title": "Tailscale v1.106 中的后量子密钥交换",
-      "originalTitle": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "score": 308
+      "title": "NSA、NIST 和后量子密码学",
+      "originalTitle": "NSA, NIST, and post-quantum cryptography",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "score": 29
     },
     {
-      "title": "macOS 27.3：新的“辅助功能”权限警告",
-      "originalTitle": "macOS 27.3: New \"Accessibility\" Permission Warning",
-      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-      "score": 215
+      "title": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？",
+      "originalTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 880
     },
     {
-      "title": "Cloudflare 将在 2027 年完全后量子",
-      "originalTitle": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "score": 759
+      "title": "让我成为百万法官：人工智能在现实世界中建立公司的基准",
+      "originalTitle": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "score": 91
     },
     {
-      "title": "Laravel 的 COBOL",
-      "originalTitle": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "score": 378
+      "title": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf]",
+      "originalTitle": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "score": 185
     },
     {
-      "title": "Prelude 9B 开放欧款",
-      "originalTitle": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "score": 812
+      "title": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个难题",
+      "originalTitle": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "score": 180
     },
     {
-      "title": "MiniMax-M4，一种开放权重、原生多模态专家混合模型",
-      "originalTitle": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "score": 408
+      "title": "如何使用 P-256、ED25519 和 Curve25519 查找和升级 SSH 和 PGP 密钥",
+      "originalTitle": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "score": 242
     }
   ],
-  "updateTime": "12/4/2026, 1:53:04 AM"
+  "updateTime": "12/5/2026, 8:53:42 AM"
 }
