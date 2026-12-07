@@ -83,65 +83,65 @@
   ],
   "hackerNews": [
     {
-      "title": "OpenSSH 增加了对复合 ML-DSA 87 / ECDSA p384 的支持",
-      "originalTitle": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "score": 101
+      "title": "永远不应该打破的硬件设计规则",
+      "originalTitle": "Hardware design rules you should never break",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "score": 219
     },
     {
-      "title": "MAI Transcribe 2.5：语音识别的新领域",
-      "originalTitle": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 184
+      "title": "使开源模型成为数学家可靠的研究助手",
+      "originalTitle": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "score": 907
     },
     {
-      "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
-      "originalTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 1083
+      "title": "FreeCAD 26.3 发布，每年发布三个版本",
+      "originalTitle": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "score": 113
     },
     {
-      "title": "Minisign 2 来了",
-      "originalTitle": "Minisign 2 Is Here",
-      "url": "https://00f.net/2026/12/04/minisign2/",
-      "score": 31
+      "title": "我花了 715 美元尝试使用 LessWrong 语料库领取 Pangram 赏金",
+      "originalTitle": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "score": 142
     },
     {
-      "title": "特工记忆的惨痛教训",
-      "originalTitle": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 290
+      "title": "访问过的链接是紫色的",
+      "originalTitle": "Visited Links Are Purple",
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
+      "score": 85
     },
     {
-      "title": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
-      "originalTitle": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 136
+      "title": "奇点解析的匿名精益证明",
+      "originalTitle": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "score": 396
     },
     {
-      "title": "开放音乐理论",
-      "originalTitle": "Open Music Theory",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
-      "score": 144
+      "title": "Pelican Ride – 骑自行车的 3D ASCII 鹈鹕，在单个 <pre> 中渲染",
+      "originalTitle": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "score": 458
     },
     {
-      "title": "我给了克劳德一架 100 美元的无人机和一些说明",
-      "originalTitle": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "score": 172
+      "title": "美国国家安全局正在权衡对人工智能加密工作的限制",
+      "originalTitle": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 318
     },
     {
-      "title": "OpenBridge，工业 UI 的现代标准",
-      "originalTitle": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
-      "score": 289
+      "title": "国际象棋开局",
+      "originalTitle": "Chess Openings",
+      "url": "https://chess-visualization.joshuadam.com/",
+      "score": 32
     },
     {
-      "title": "双光子介观镜",
-      "originalTitle": "Two-Photon Mesoscope",
-      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-      "score": 53
+      "title": "破解苏黎世一家律师事务所窗口的密码",
+      "originalTitle": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "score": 533
     }
   ],
-  "updateTime": "12/6/2026, 8:39:45 AM"
+  "updateTime": "12/7/2026, 9:37:59 AM"
 }
