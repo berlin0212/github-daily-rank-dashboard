@@ -2,146 +2,146 @@
   "githubRank": [
     {
       "rank": 1,
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "totalStars": "9.4k",
-      "dailyGrowth": "2020",
-      "description": "为 AI 代理构建的无头 Blender 的 1.2 MB 纯 Rust 重写 — 3D B-rep 建模引擎、CLI 和 MCP 服务器"
+      "name": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "totalStars": "8.8k",
+      "dailyGrowth": "3233",
+      "description": "larp (CNF Build) - GPL-3.0 或更高版本的 Xbox 系列到 Windows D3D12 兼容层源（提交 1c2a608）。没有游戏文件、代码或资产。"
     },
     {
       "rank": 2,
-      "name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "totalStars": "3.6k",
-      "dailyGrowth": "587",
-      "description": "在 Windows 桌面上运行 macOS 应用程序，并具有后台运行时和集成的应用程序窗口。"
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "totalStars": "12.5k",
+      "dailyGrowth": "3098",
+      "description": "为 AI 代理构建的无头 Blender 的 1.2 MB 纯 Rust 重写 — 3D B-rep 建模引擎、CLI 和 MCP 服务器"
     },
     {
       "rank": 3,
-      "name": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "totalStars": "14.3k",
-      "dailyGrowth": "448",
-      "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "totalStars": "11.5k",
+      "dailyGrowth": "1747",
+      "description": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
     },
     {
       "rank": 4,
-      "name": "QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "totalStars": "6.9k",
-      "dailyGrowth": "336",
-      "description": ""
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "totalStars": "5k",
+      "dailyGrowth": "1312",
+      "description": "在 Windows 桌面上运行 macOS 应用程序，并具有后台运行时和集成的应用程序窗口。"
     },
     {
       "rank": 5,
-      "name": "Minireel/HGhub",
-      "url": "https://github.com/Minireel/HGhub",
-      "totalStars": "13.3k",
-      "dailyGrowth": "285",
-      "description": "插件媒体播放器"
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "totalStars": "7.5k",
+      "dailyGrowth": "586",
+      "description": ""
     },
     {
       "rank": 6,
-      "name": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "totalStars": "16.7k",
-      "dailyGrowth": "257",
-      "description": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "totalStars": "14.9k",
+      "dailyGrowth": "579",
+      "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
     },
     {
       "rank": 7,
-      "name": "Nwflower/Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "totalStars": "2.5k",
-      "dailyGrowth": "247",
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "totalStars": "12.4k",
+      "dailyGrowth": "526",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     },
     {
       "rank": 8,
       "name": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "totalStars": "6k",
-      "dailyGrowth": "235",
+      "totalStars": "6.6k",
+      "dailyGrowth": "523",
       "description": "除了 Linux、CUDA 和操作系统之外：裸机 UEFI Ring-0 自进化 AI 操作系统在纯 x86-64 NASM 和 SM86 SASS 中的单个 RTX 3090 上运行 Qwen4-35B-A3B（150 tok/s，22 GB VRAM 中的 64K ctx，Tiny C + 热重载）。"
     },
     {
       "rank": 9,
-      "name": "patch-gg/pixelfx",
-      "url": "https://github.com/patch-gg/pixelfx",
-      "totalStars": "11.3k",
-      "dailyGrowth": "200",
-      "description": "244 个像素艺术效果，每一个都是一小段代码。加上克劳德代码技能来创造你自己的。"
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "totalStars": "17.2k",
+      "dailyGrowth": "473",
+      "description": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
     },
     {
       "rank": 10,
-      "name": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "totalStars": "5.6k",
-      "dailyGrowth": "190",
-      "description": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "totalStars": "3k",
+      "dailyGrowth": "432",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
     }
   ],
   "hackerNews": [
     {
-      "title": "永远不应该打破的硬件设计规则",
-      "originalTitle": "Hardware design rules you should never break",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "score": 219
+      "title": "十年前我向HN寻求帮助",
+      "originalTitle": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "score": 438
     },
     {
-      "title": "使开源模型成为数学家可靠的研究助手",
-      "originalTitle": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 907
+      "title": "谢谢 HN：六年数学",
+      "originalTitle": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "score": 1089
     },
     {
-      "title": "FreeCAD 26.3 发布，每年发布三个版本",
-      "originalTitle": "FreeCAD 26.3 released, moving to three releases a year",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "score": 113
+      "title": "从 4.11 开始，非特权用户可以劫持 Linux 内核上的 TCP 端口",
+      "originalTitle": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "score": 646
     },
     {
-      "title": "我花了 715 美元尝试使用 LessWrong 语料库领取 Pangram 赏金",
-      "originalTitle": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "score": 142
+      "title": "Jeveration：一种冻结的视觉语言模型 –> 512 px 图像作为一个决定",
+      "originalTitle": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "score": 56
     },
     {
-      "title": "访问过的链接是紫色的",
-      "originalTitle": "Visited Links Are Purple",
-      "url": "https://dbushell.com/2026/11/16/visited-links/",
-      "score": 85
+      "title": "问HN：学习是浪费时间吗？",
+      "originalTitle": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "score": 763
     },
     {
-      "title": "奇点解析的匿名精益证明",
-      "originalTitle": "Anonymous Lean proof of resolution of singularities",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "score": 396
+      "title": "Allstate首席执行官：大范围的技术中断是“必要的”并且是“故意的”",
+      "originalTitle": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "score": 267
     },
     {
-      "title": "Pelican Ride – 骑自行车的 3D ASCII 鹈鹕，在单个 <pre> 中渲染",
-      "originalTitle": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "url": "https://chetaslua.github.io/pelican-ride/",
-      "score": 458
+      "title": "在 Zoom 的自定义视频编解码器中查找零日 RCE",
+      "originalTitle": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "score": 229
     },
     {
-      "title": "美国国家安全局正在权衡对人工智能加密工作的限制",
-      "originalTitle": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "score": 318
+      "title": "Alpöge 声称证明了 ABC、Vojta 和其他主要数论猜想",
+      "originalTitle": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "score": 357
     },
     {
-      "title": "国际象棋开局",
-      "originalTitle": "Chess Openings",
-      "url": "https://chess-visualization.joshuadam.com/",
-      "score": 32
+      "title": "已有 21 年历史的 Linux 内核缺陷可通过精心设计的 IPv6 数据包绕过防火墙",
+      "originalTitle": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "score": 293
     },
     {
-      "title": "破解苏黎世一家律师事务所窗口的密码",
-      "originalTitle": "Cracking the cryptogram in a Zürich law firm's window",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 533
+      "title": "问 HN：人工智能“技能”无关紧要吗？",
+      "originalTitle": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "score": 384
     }
   ],
-  "updateTime": "12/7/2026, 9:37:59 AM"
+  "updateTime": "12/8/2026, 11:45:25 AM"
 }
