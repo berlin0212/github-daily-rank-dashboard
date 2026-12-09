@@ -4,144 +4,144 @@
       "rank": 1,
       "name": "gamingwithhomie/larp",
       "url": "https://github.com/gamingwithhomie/larp",
-      "totalStars": "8.8k",
-      "dailyGrowth": "3233",
+      "totalStars": "11.6k",
+      "dailyGrowth": "2802",
       "description": "larp (CNF Build) - GPL-3.0 或更高版本的 Xbox 系列到 Windows D3D12 兼容层源（提交 1c2a608）。没有游戏文件、代码或资产。"
     },
     {
       "rank": 2,
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "totalStars": "12.5k",
-      "dailyGrowth": "3098",
-      "description": "为 AI 代理构建的无头 Blender 的 1.2 MB 纯 Rust 重写 — 3D B-rep 建模引擎、CLI 和 MCP 服务器"
-    },
-    {
-      "rank": 3,
       "name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "totalStars": "11.5k",
-      "dailyGrowth": "1747",
+      "totalStars": "12.9k",
+      "dailyGrowth": "1334",
       "description": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
     },
     {
+      "rank": 3,
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "totalStars": "13.8k",
+      "dailyGrowth": "1230",
+      "description": "用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI 和 MCP 服务器"
+    },
+    {
       "rank": 4,
-      "name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "totalStars": "5k",
-      "dailyGrowth": "1312",
-      "description": "在 Windows 桌面上运行 macOS 应用程序，并具有后台运行时和集成的应用程序窗口。"
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "totalStars": "3.5k",
+      "dailyGrowth": "1195",
+      "description": "游戏一切：玩游戏。学习任何东西"
     },
     {
       "rank": 5,
-      "name": "QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "totalStars": "7.5k",
-      "dailyGrowth": "586",
-      "description": ""
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "totalStars": "5.7k",
+      "dailyGrowth": "719",
+      "description": "在 Windows 桌面上运行 macOS 应用程序，并具有后台运行时和集成的应用程序窗口。"
     },
     {
       "rank": 6,
-      "name": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "totalStars": "14.9k",
-      "dailyGrowth": "579",
-      "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
+      "name": "JenkinWoo/sheeridVerify",
+      "url": "https://github.com/JenkinWoo/sheeridVerify",
+      "totalStars": "5.7k",
+      "dailyGrowth": "616",
+      "description": ""
     },
     {
       "rank": 7,
       "name": "kunkundi/crossdesk",
       "url": "https://github.com/kunkundi/crossdesk",
-      "totalStars": "12.4k",
-      "dailyGrowth": "526",
+      "totalStars": "12.7k",
+      "dailyGrowth": "370",
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     },
     {
       "rank": 8,
-      "name": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "totalStars": "6.6k",
-      "dailyGrowth": "523",
-      "description": "除了 Linux、CUDA 和操作系统之外：裸机 UEFI Ring-0 自进化 AI 操作系统在纯 x86-64 NASM 和 SM86 SASS 中的单个 RTX 3090 上运行 Qwen4-35B-A3B（150 tok/s，22 GB VRAM 中的 64K ctx，Tiny C + 热重载）。"
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "totalStars": "3.2k",
+      "dailyGrowth": "273",
+      "description": "MCP 文件系统工具"
     },
     {
       "rank": 9,
-      "name": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "totalStars": "17.2k",
-      "dailyGrowth": "473",
-      "description": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "totalStars": "3.2k",
+      "dailyGrowth": "222",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
     },
     {
       "rank": 10,
-      "name": "Nwflower/Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "totalStars": "3k",
-      "dailyGrowth": "432",
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "totalStars": "6.2k",
+      "dailyGrowth": "217",
+      "description": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
     }
   ],
   "hackerNews": [
     {
-      "title": "十年前我向HN寻求帮助",
-      "originalTitle": "Ten years ago I asked HN for help",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "score": 438
+      "title": "Anneal – Lean 4 中 Rust 程序的形式验证",
+      "originalTitle": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "score": 426
     },
     {
-      "title": "谢谢 HN：六年数学",
-      "originalTitle": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 1089
+      "title": "柯达恢复缩微胶卷的长期记录保存",
+      "originalTitle": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "score": 192
     },
     {
-      "title": "从 4.11 开始，非特权用户可以劫持 Linux 内核上的 TCP 端口",
-      "originalTitle": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "score": 646
+      "title": "纳米香蕉3",
+      "originalTitle": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "score": 1126
     },
     {
-      "title": "Jeveration：一种冻结的视觉语言模型 –> 512 px 图像作为一个决定",
-      "originalTitle": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-      "url": "https://carol-lyh.github.io/Jeveration/",
-      "score": 56
+      "title": "着色器数学的 10 个级别",
+      "originalTitle": "The 10 Levels of Shader Math",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "score": 108
     },
     {
-      "title": "问HN：学习是浪费时间吗？",
-      "originalTitle": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "score": 763
+      "title": "Intel 8087芯片：对数算法",
+      "originalTitle": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "score": 84
     },
     {
-      "title": "Allstate首席执行官：大范围的技术中断是“必要的”并且是“故意的”",
-      "originalTitle": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "score": 267
+      "title": "关于唐纳德·高德纳 (Donald Knuth) 的讲座“克劳德和计算机编程的艺术”",
+      "originalTitle": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 917
     },
     {
-      "title": "在 Zoom 的自定义视频编解码器中查找零日 RCE",
-      "originalTitle": "Finding a zero-day RCE in Zoom's custom video codec",
-      "url": "https://mrbruh.com/zoom/",
-      "score": 229
-    },
-    {
-      "title": "Alpöge 声称证明了 ABC、Vojta 和其他主要数论猜想",
-      "originalTitle": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "score": 357
-    },
-    {
-      "title": "已有 21 年历史的 Linux 内核缺陷可通过精心设计的 IPv6 数据包绕过防火墙",
-      "originalTitle": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "score": 293
-    },
-    {
-      "title": "问 HN：人工智能“技能”无关紧要吗？",
-      "originalTitle": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
+      "title": "Un cri de Cœur crypto：限制 LLM 在密码学研究中的使用是不好的",
+      "originalTitle": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "score": 384
+    },
+    {
+      "title": "Chrome 将配置签名从 P-256 切换为混合后量子 MLDSA 和 P-256",
+      "originalTitle": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "score": 164
+    },
+    {
+      "title": "织女星",
+      "originalTitle": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "score": 436
+    },
+    {
+      "title": "2026 年人工智能现状",
+      "originalTitle": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 502
     }
   ],
-  "updateTime": "12/8/2026, 11:45:25 AM"
+  "updateTime": "12/9/2026, 12:30:07 PM"
 }
