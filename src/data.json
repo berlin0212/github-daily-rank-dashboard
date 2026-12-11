@@ -2,146 +2,146 @@
   "githubRank": [
     {
       "rank": 1,
-      "name": "gamingwithhomie/larp",
-      "url": "https://github.com/gamingwithhomie/larp",
-      "totalStars": "13.8k",
-      "dailyGrowth": "2219",
-      "description": "larp (CNF Build) - GPL-3.0 或更高版本的 Xbox 系列到 Windows D3D12 兼容层源（提交 1c2a608）。没有游戏文件、代码或资产。"
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "totalStars": "17.2k",
+      "dailyGrowth": "1696",
+      "description": "用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI 和 MCP 服务器"
     },
     {
       "rank": 2,
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
+      "name": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
       "totalStars": "15.5k",
-      "dailyGrowth": "1767",
-      "description": "用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI 和 MCP 服务器"
+      "dailyGrowth": "1646",
+      "description": "镜像（只读）。 LarpCity 开发移至 https://git.larpcity.xyz/larpcity/larp — 那里存在未解决的问题和 PR。"
     },
     {
       "rank": 3,
       "name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "totalStars": "14.5k",
-      "dailyGrowth": "1661",
+      "totalStars": "16.2k",
+      "dailyGrowth": "1645",
       "description": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
     },
     {
       "rank": 4,
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "totalStars": "4.5k",
-      "dailyGrowth": "1003",
+      "totalStars": "5.7k",
+      "dailyGrowth": "1224",
       "description": "游戏一切：玩游戏。学习任何东西"
     },
     {
       "rank": 5,
-      "name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "totalStars": "6.4k",
-      "dailyGrowth": "755",
-      "description": "在 Windows 桌面上运行 macOS 应用程序，并具有后台运行时和集成的应用程序窗口。"
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "totalStars": "4.2k",
+      "dailyGrowth": "672",
+      "description": "精彩的克劳德交易资源精选列表。"
     },
     {
       "rank": 6,
-      "name": "openai/mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "totalStars": "3.5k",
-      "dailyGrowth": "345",
-      "description": "MCP 文件系统工具"
-    },
-    {
-      "rank": 7,
-      "name": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "totalStars": "13.1k",
-      "dailyGrowth": "327",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
-    },
-    {
-      "rank": 8,
-      "name": "xiaoyang111222/cn-math-taxonomy",
-      "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
-      "totalStars": "10.5k",
-      "dailyGrowth": "283",
-      "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。"
-    },
-    {
-      "rank": 9,
-      "name": "MiniMax-AI/MFlashKV",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "totalStars": "2.6k",
-      "dailyGrowth": "274",
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "totalStars": "2.9k",
+      "dailyGrowth": "526",
       "description": ""
     },
     {
+      "rank": 7,
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "totalStars": "6.9k",
+      "dailyGrowth": "470",
+      "description": "在 Windows 上运行 macOS 应用程序在自己的窗口中。 WSM 通过 Xcode、iOS 模拟器、USB 设备转发和桌面集成来管理运行时。 macOS 27 支持处于实验阶段。"
+    },
+    {
+      "rank": 8,
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "totalStars": "15.9k",
+      "dailyGrowth": "263",
+      "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
+    },
+    {
+      "rank": 9,
+      "name": "xiaoyang111222/cn-math-taxonomy",
+      "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
+      "totalStars": "10.8k",
+      "dailyGrowth": "236",
+      "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。"
+    },
+    {
       "rank": 10,
-      "name": "Nwflower/Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "totalStars": "3.4k",
-      "dailyGrowth": "243",
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "totalStars": "13.3k",
+      "dailyGrowth": "234",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     }
   ],
   "hackerNews": [
     {
-      "title": "GitHub 赞助商对 1,000 美元的捐款收取了 1,000 美元的费用",
-      "originalTitle": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "score": 1345
+      "title": "停止 STOP CSAM 法案",
+      "originalTitle": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "score": 86
     },
     {
-      "title": "丹麦非营利性 Facebook 替代品在两天内就完成了两年用户目标",
-      "originalTitle": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
-      "score": 428
+      "title": "OpenFace——开源人工智能模型的永久档案",
+      "originalTitle": "OpenFace – a permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "score": 337
     },
     {
-      "title": "Qwen-SVG",
-      "originalTitle": "Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "score": 194
+      "title": "你的儿子是开源人工智能黑客吗？",
+      "originalTitle": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 852
     },
     {
-      "title": "Cloudflare 从比利时强制撤回 1.1.1.1",
-      "originalTitle": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "score": 606
+      "title": "DeepSeek 考虑 250B 美元 IPO，将于 2 月份提交申请",
+      "originalTitle": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "score": 311
     },
     {
-      "title": "AlphaFold 激酶组：绘制细胞内部线路图",
-      "originalTitle": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "score": 49
+      "title": "半径",
+      "originalTitle": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "score": 88
     },
     {
-      "title": "Raspberry Pi 5 暂停 RAM 支持",
-      "originalTitle": "Raspberry Pi 5 sees suspend to RAM support",
-      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
-      "score": 93
+      "title": "危害全球护照、签证和移民系统",
+      "originalTitle": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "score": 293
     },
     {
-      "title": "谷歌翻译工程师辞职抗议人工智能递归自我改进",
-      "originalTitle": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
-      "url": "https://whyileftgoogle.ai/",
-      "score": 9
+      "title": "哎呀，我们都依赖微软，结果又被烧了",
+      "originalTitle": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "score": 312
     },
     {
-      "title": "在游戏中对车辆进行编程",
-      "originalTitle": "Programming Vehicles in Games",
-      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-      "score": 69
+      "title": "问 HN：学习 AI 的技术书籍？",
+      "originalTitle": "Ask HN: Technical Books for Learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "score": 14
     },
     {
-      "title": "想知道通用药物名称从何而来？芝加哥的两个女人，那就是那里",
-      "originalTitle": "Wonder where generic drug names come from? Two women in Chicago, that's where",
-      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
-      "score": 41
+      "title": "我又回到了日常驾驶黑莓手机的状态",
+      "originalTitle": "I'm Back to Daily-Driving a BlackBerry Kind Of",
+      "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+      "score": 79
     },
     {
-      "title": "苹果测试因错过设备付款而锁定 iPhone 应用程序",
-      "originalTitle": "Apple tests locking iPhone apps over missed device payments",
-      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-      "score": 150
+      "title": "克劳德试图用一种虚构的语言来隐藏自己的想法。语言学家解码它",
+      "originalTitle": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "score": 413
     }
   ],
-  "updateTime": "12/10/2026, 3:11:15 PM"
+  "updateTime": "12/11/2026, 4:12:58 PM"
 }
