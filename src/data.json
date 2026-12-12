@@ -2,146 +2,146 @@
   "githubRank": [
     {
       "rank": 1,
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "totalStars": "17.2k",
-      "dailyGrowth": "1696",
-      "description": "用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI 和 MCP 服务器"
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "totalStars": "7.7k",
+      "dailyGrowth": "3056",
+      "description": "打开一个应用程序。你在 iOS 中。"
     },
     {
       "rank": 2,
-      "name": "gamingwithhomie/larp",
-      "url": "https://github.com/gamingwithhomie/larp",
-      "totalStars": "15.5k",
-      "dailyGrowth": "1646",
-      "description": "镜像（只读）。 LarpCity 开发移至 https://git.larpcity.xyz/larpcity/larp — 那里存在未解决的问题和 PR。"
-    },
-    {
-      "rank": 3,
       "name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "totalStars": "16.2k",
-      "dailyGrowth": "1645",
+      "totalStars": "17.4k",
+      "dailyGrowth": "1269",
       "description": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
     },
     {
+      "rank": 3,
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "totalStars": "18.3k",
+      "dailyGrowth": "1123",
+      "description": "用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI 和 MCP 服务器"
+    },
+    {
       "rank": 4,
-      "name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "totalStars": "5.7k",
-      "dailyGrowth": "1224",
-      "description": "游戏一切：玩游戏。学习任何东西"
+      "name": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "totalStars": "16k",
+      "dailyGrowth": "547",
+      "description": "LarpCity 主存储库。只读镜像：git.larpcity.xyz/larpcity/larp"
     },
     {
       "rank": 5,
-      "name": "RitOnchain/awesome-claude-trading",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "totalStars": "4.2k",
-      "dailyGrowth": "672",
-      "description": "精彩的克劳德交易资源精选列表。"
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "totalStars": "6.2k",
+      "dailyGrowth": "479",
+      "description": "游戏一切：玩游戏。学习任何东西"
     },
     {
       "rank": 6,
       "name": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "totalStars": "2.9k",
-      "dailyGrowth": "526",
-      "description": ""
+      "totalStars": "3.4k",
+      "dailyGrowth": "455",
+      "description": "基于 vLLM 构建的性能设计生产 LLM 推理引擎和适用于 AWS Trainium 的 NKI 内核堆栈。"
     },
     {
       "rank": 7,
-      "name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "totalStars": "6.9k",
-      "dailyGrowth": "470",
-      "description": "在 Windows 上运行 macOS 应用程序在自己的窗口中。 WSM 通过 Xcode、iOS 模拟器、USB 设备转发和桌面集成来管理运行时。 macOS 27 支持处于实验阶段。"
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "totalStars": "3.4k",
+      "dailyGrowth": "369",
+      "description": "量化交易机器人背后的数学原理：适用于任何交易系统的 10 个级别、50 个公式、148 个经过测试的 Python 函数。包括面试问题。"
     },
     {
       "rank": 8,
-      "name": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "totalStars": "15.9k",
-      "dailyGrowth": "263",
-      "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "totalStars": "2.5k",
+      "dailyGrowth": "342",
+      "description": "为人工智能代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都有原始字节支持。"
     },
     {
       "rank": 9,
-      "name": "xiaoyang111222/cn-math-taxonomy",
-      "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
-      "totalStars": "10.8k",
-      "dailyGrowth": "236",
-      "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。"
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "totalStars": "16.1k",
+      "dailyGrowth": "246",
+      "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
     },
     {
       "rank": 10,
-      "name": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "totalStars": "13.3k",
-      "dailyGrowth": "234",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "totalStars": "5.4k",
+      "dailyGrowth": "228",
+      "description": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
     }
   ],
   "hackerNews": [
     {
-      "title": "停止 STOP CSAM 法案",
-      "originalTitle": "Stop the STOP CSAM Act",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "score": 86
+      "title": "Apple Store 员工未经同意为顾客注册自动续订试用",
+      "originalTitle": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "score": 180
     },
     {
-      "title": "OpenFace——开源人工智能模型的永久档案",
-      "originalTitle": "OpenFace – a permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "score": 337
+      "title": "搜索走私：人工智能通过研究来证明其观点",
+      "originalTitle": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "score": 408
     },
     {
-      "title": "你的儿子是开源人工智能黑客吗？",
-      "originalTitle": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "score": 852
+      "title": "旧互联网是什么以及为什么它更好",
+      "originalTitle": "What the Old Internet Was and Why It Was Better",
+      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "score": 73
     },
     {
-      "title": "DeepSeek 考虑 250B 美元 IPO，将于 2 月份提交申请",
-      "originalTitle": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "score": 311
+      "title": "GPT-6.3 阿斯特拉",
+      "originalTitle": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1593
     },
     {
-      "title": "半径",
-      "originalTitle": "Radius",
-      "url": "https://earendil.com/posts/radius/",
-      "score": 88
+      "title": "Phosphor3D（像 1996 年一样在 HTML5 中渲染 3D）",
+      "originalTitle": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "score": 43
     },
     {
-      "title": "危害全球护照、签证和移民系统",
-      "originalTitle": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "score": 293
+      "title": "Show HN：构建点对点“互联网”",
+      "originalTitle": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "score": 74
     },
     {
-      "title": "哎呀，我们都依赖微软，结果又被烧了",
-      "originalTitle": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "score": 312
+      "title": "哪个英国城市给你留下的租金后最多的钱？",
+      "originalTitle": "Which UK city leaves you with the most money after rent?",
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "score": 28
     },
     {
-      "title": "问 HN：学习 AI 的技术书籍？",
-      "originalTitle": "Ask HN: Technical Books for Learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "score": 14
+      "title": "TRACE 法案注释",
+      "originalTitle": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "score": 210
     },
     {
-      "title": "我又回到了日常驾驶黑莓手机的状态",
-      "originalTitle": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-      "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
-      "score": 79
+      "title": "我们居住的地方和不居住的地方",
+      "originalTitle": "Where We Live, and Where We Don't",
+      "url": "https://wherewelive.bogachev.fr/",
+      "score": 4
     },
     {
-      "title": "克劳德试图用一种虚构的语言来隐藏自己的想法。语言学家解码它",
-      "originalTitle": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "score": 413
+      "title": "外交官如何看待世界",
+      "originalTitle": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "score": 422
     }
   ],
-  "updateTime": "12/11/2026, 4:12:58 PM"
+  "updateTime": "12/12/2026, 3:28:53 PM"
 }
