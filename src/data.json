@@ -26,14 +26,6 @@
     },
     {
       "rank": 4,
-      "name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "totalStars": "18.3k",
-      "dailyGrowth": "829",
-      "description": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
-    },
-    {
-      "rank": 5,
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "totalStars": "5.7k",
@@ -41,7 +33,7 @@
       "description": "您的计算机或手机上的未经审查的人工智能。一个命令会检查您的设备，选择排名最高的型号，然后在 Ollama 中安装和调整它。免费、离线、私密。"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "gamingwithhomie/larp",
       "url": "https://github.com/gamingwithhomie/larp",
       "totalStars": "16.4k",
@@ -49,7 +41,7 @@
       "description": "LarpCity 主存储库。只读镜像：git.larpcity.xyz/larpcity/larp"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "name": "QwenLM/Qwen-SVG",
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "totalStars": "2.9k",
@@ -57,7 +49,7 @@
       "description": ""
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
       "totalStars": "3.6k",
@@ -65,7 +57,7 @@
       "description": "量化交易机器人背后的数学原理：适用于任何交易系统的 10 个级别、50 个公式、148 个经过测试的 Python 函数。包括面试问题。"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "totalStars": "2.9k",
@@ -73,75 +65,83 @@
       "description": "适用于 LangCore 的零 SDK WebGL2 Live2D Studio（47 部分 Nano Banana 3 装备、Physics3、本地 ARKit 52 隐私面部跟踪、5 种语言桌面和移动 UI + 代理技能）"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "totalStars": "6.5k",
       "dailyGrowth": "259",
       "description": "游戏一切：玩游戏。学习任何东西"
+    },
+    {
+      "rank": 10,
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "totalStars": "8.2k",
+      "dailyGrowth": "233",
+      "description": ""
     }
   ],
   "hackerNews": [
     {
-      "title": "苹果密码重置离线，错误503",
-      "originalTitle": "Apple's password reset is offline with error 503",
-      "url": "https://iforgot.apple.com/",
-      "score": 33
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "originalTitle": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "score": 752
     },
     {
-      "title": "消失的白色圣诞节",
-      "originalTitle": "Disappearing White Christmas",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "score": 127
+      "title": "GitHub 赞助商仍未向开源开发者支付数千美元",
+      "originalTitle": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "score": 901
     },
     {
-      "title": "随着医疗费用压垮美国人，医疗保健首席执行官带回家 $4.3B",
-      "originalTitle": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "score": 176
+      "title": "HashiCorp HCP Terraform 周末后仍处于关闭状态",
+      "originalTitle": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "score": 126
     },
     {
-      "title": "问HN：您对什么感到乐观？",
-      "originalTitle": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "score": 305
+      "title": "Google Antigravity CLI：25 MB 后台任务日志在约 3.5 小时内写入 287 GB",
+      "originalTitle": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "score": 228
     },
     {
-      "title": "工程面料在极热条件下可使皮肤降温高达 12°C",
-      "originalTitle": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "score": 56
+      "title": "问 HN：您如何应对人工智能焦虑？",
+      "originalTitle": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "score": 51
     },
     {
-      "title": "内存安全的 C 和 C++，在编译时检查",
-      "originalTitle": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
-      "score": 242
-    },
-    {
-      "title": "我在阿尔茨海默病论文中发现了重复使用的图像",
-      "originalTitle": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "score": 594
-    },
-    {
-      "title": "Show HN：面向数组的 lang 和韩语 Hangul 的混搭",
-      "originalTitle": "Show HN: A mashup between array-oriented lang and Korean Hangul",
-      "url": "https://garo-lang.interjectedfuture.com/",
-      "score": 10
-    },
-    {
-      "title": "扩展黎曼假设",
-      "originalTitle": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "score": 413
-    },
-    {
-      "title": "由 500 个合并修复构建的修补手册",
-      "originalTitle": "A patching playbook built from 500 merged fixes",
-      "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频",
+      "originalTitle": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
       "score": 37
+    },
+    {
+      "title": "Strudel Flow：基于流程的音乐音序器",
+      "originalTitle": "Strudel Flow: a flow-based musical sequencer",
+      "url": "https://xyflow.com/strudel-flow",
+      "score": 47
+    },
+    {
+      "title": "NT4的出现",
+      "originalTitle": "Advent of NT4",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "score": 67
+    },
+    {
+      "title": "科赫雪花的 O(N) 隐式表示",
+      "originalTitle": "An O(N) implicit representation for the Koch Snowflake",
+      "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+      "score": 5
+    },
+    {
+      "title": "我将离开 Canonical 并计划支持纳米比亚的开源软件",
+      "originalTitle": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "score": 569
     }
   ],
-  "updateTime": "12/13/2026, 2:16:58 PM"
+  "updateTime": "12/14/2026, 3:26:08 PM"
 }
