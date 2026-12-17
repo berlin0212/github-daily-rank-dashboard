@@ -2,146 +2,146 @@
   "githubRank": [
     {
       "rank": 1,
-      "name": "skuza-oss/vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "totalStars": "11.2k",
-      "dailyGrowth": "1535",
-      "description": "VODKA — skuza 的高性能 Windows D3D12 Xbox 系列兼容性层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9"
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "totalStars": "17.1k",
+      "dailyGrowth": "10990",
+      "description": "OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。"
     },
     {
       "rank": 2,
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "totalStars": "9k",
-      "dailyGrowth": "1497",
-      "description": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
+      "name": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "totalStars": "12.3k",
+      "dailyGrowth": "1066",
+      "description": "VODKA — skuza 的高性能 Windows D3D12 Xbox 系列兼容性层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9"
     },
     {
       "rank": 3,
-      "name": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "totalStars": "13.9k",
-      "dailyGrowth": "1003",
-      "description": "打开一个应用程序。你在 iOS 中。"
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "totalStars": "10k",
+      "dailyGrowth": "999",
+      "description": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
     },
     {
       "rank": 4,
-      "name": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "totalStars": "8.5k",
-      "dailyGrowth": "427",
-      "description": "除了 Linux、CUDA 和操作系统之外：裸机 UEFI Ring-0 自进化 AI 操作系统在纯 x86-64 NASM 和 SM86 SASS 中的单个 RTX 3090 上运行 Qwen4-35B-A3B（150 tok/s，22 GB VRAM 中的 64K ctx，Tiny C + 热重载）。"
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "totalStars": "14.7k",
+      "dailyGrowth": "820",
+      "description": "打开一个应用程序。你在 iOS 中。"
     },
     {
       "rank": 5,
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "totalStars": "7.7k",
-      "dailyGrowth": "379",
+      "totalStars": "8k",
+      "dailyGrowth": "301",
       "description": "游戏一切：玩游戏。学习任何东西"
     },
     {
       "rank": 6,
-      "name": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "totalStars": "7k",
-      "dailyGrowth": "349",
-      "description": "您的计算机或手机上的未经审查的人工智能。一个命令会检查您的设备，选择排名最高的型号，然后在 Ollama 中安装和调整它。免费、离线、私密。"
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "totalStars": "9.1k",
+      "dailyGrowth": "297",
+      "description": "适用于 NVIDIA GPU（Maxwell 到 Blackwell）的洁净室 Rust Linux 内核驱动程序，具有库存 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性"
     },
     {
       "rank": 7,
-      "name": "Eglantine-Community/Eglantine",
-      "url": "https://github.com/Eglantine-Community/Eglantine",
-      "totalStars": "6.8k",
-      "dailyGrowth": "171",
-      "description": "专为 Windows、Linux 和 MacOS 构建的实验性 Switch 2 模拟器。"
+      "name": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "totalStars": "10.8k",
+      "dailyGrowth": "243",
+      "description": ""
     },
     {
       "rank": 8,
-      "name": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "totalStars": "16.9k",
-      "dailyGrowth": "169",
-      "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "totalStars": "2.9k",
+      "dailyGrowth": "242",
+      "description": "ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快。循环 2B 语言模型、DiT 和 MLX、PyTorch/vLLM 和 C++ 的音频解码器。"
     },
     {
       "rank": 9,
-      "name": "3441293738/creatorhub",
-      "url": "https://github.com/3441293738/creatorhub",
-      "totalStars": "5.2k",
-      "dailyGrowth": "149",
-      "description": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio"
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "totalStars": "8.7k",
+      "dailyGrowth": "204",
+      "description": "除了 Linux、CUDA 和操作系统之外：裸机 UEFI Ring-0 自进化 AI 操作系统在纯 x86-64 NASM 和 SM86 SASS 中的单个 RTX 3090 上运行 Qwen4-35B-A3B（150 tok/s，22 GB VRAM 中的 64K ctx，Tiny C + 热重载）。"
     },
     {
       "rank": 10,
-      "name": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "totalStars": "14.1k",
-      "dailyGrowth": "144",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "totalStars": "17.1k",
+      "dailyGrowth": "186",
+      "description": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
     }
   ],
   "hackerNews": [
     {
-      "title": "“停止培训放射科医生”10 年后，AI 未能完成 81-93% 的完整 CT 报告",
-      "originalTitle": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "score": 155
+      "title": "告诉 HN：加拿大刚刚通过了破坏隐私的 C-22 法案，公司正在离开",
+      "originalTitle": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "score": 1154
     },
     {
-      "title": "WebGL 2 中的体积云，在浏览器中实时渲染",
-      "originalTitle": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
-      "score": 82
+      "title": "安娜档案馆的终结",
+      "originalTitle": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 2852
     },
     {
-      "title": "Rtings 发现电视固件提及其名称，用于在测试过程中作弊 [视频]",
-      "originalTitle": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 761
+      "title": "谴责 Alpöge 和 Anthropic 的反科学行为",
+      "originalTitle": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "score": 195
     },
     {
-      "title": "在苹果未做出回应后，研究人员发布了 iOS 零日漏洞",
-      "originalTitle": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "score": 2272
+      "title": "拥有你的手机",
+      "originalTitle": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "score": 994
     },
     {
-      "title": "Pwned Rewind：回顾您的数据泄露历史",
-      "originalTitle": "Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "score": 21
+      "title": "从 v4.20 开始，每个内核上的 Linux 权限提升",
+      "originalTitle": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "score": 308
     },
     {
-      "title": "TrueVault (YC W14) 正在招聘 AE 和客户成功工程师",
-      "originalTitle": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-      "url": "https://www.ycombinator.com/companies/truevault",
-      "score": 1
+      "title": "Windscribe 即将离开加拿大",
+      "originalTitle": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "score": 319
     },
     {
-      "title": "人工智能攻击工具正在对科技债务发出追加保证金通知",
-      "originalTitle": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 264
+      "title": "FreeBSD 15.2 发布",
+      "originalTitle": "FreeBSD 15.2 Release",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "score": 36
     },
     {
-      "title": "开放试点1.0",
-      "originalTitle": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 924
+      "title": "PgBouncer 1.26.2 修复了 10 个 CVE，包括使用密码“MD5”登录",
+      "originalTitle": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "score": 132
     },
     {
-      "title": "数学神话：黄金比例",
-      "originalTitle": "Myths of Maths: The Golden Ratio",
-      "url": "https://plus.maths.org/myths-maths-golden-ratio",
-      "score": 56
+      "title": "点击“不允许”并没有阻止应用程序访问 iOS 中的相机",
+      "originalTitle": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "score": 412
     },
     {
-      "title": "双子座的决定2",
-      "originalTitle": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 457
+      "title": "Show HN：我80岁了，用AI打造智慧游乐场",
+      "originalTitle": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "score": 246
     }
   ],
-  "updateTime": "12/16/2026, 12:10:32 PM"
+  "updateTime": "12/17/2026, 6:59:36 AM"
 }
