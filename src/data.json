@@ -83,65 +83,65 @@
   ],
   "hackerNews": [
     {
-      "title": "最便宜/最快的未经审查 DeepSeek v4.1 1214 Flash – 812 令牌/秒",
-      "originalTitle": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "score": 172
+      "title": "再见，人类",
+      "originalTitle": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "score": 1094
     },
     {
-      "title": "告诉 HN：Opus 5.5 拒绝处理任何“与生物学相关”的代码",
-      "originalTitle": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "score": 1301
+      "title": "Anthropic 的终局：人工智能护栏由法律强制执行，由密码学验证",
+      "originalTitle": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "score": 517
     },
     {
-      "title": "Birch 和 Swinnerton-Dyer 对于 Q 上的椭圆曲线的秩猜想",
-      "originalTitle": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "score": 180
-    },
-    {
-      "title": "AMD 的 Venice SoC：畅游数据运河",
-      "originalTitle": "AMD's Venice SoC: Navigating the Data Canals",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "score": 30
-    },
-    {
-      "title": "不支付 Claude API 费率",
-      "originalTitle": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 628
-    },
-    {
-      "title": "当你失明时，代码是什么样子的",
-      "originalTitle": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "score": 293
-    },
-    {
-      "title": "Show HN：ESP-DECT，5 美元 ESP32-S3 上的 DECT 基站，无 DECT 芯片",
-      "originalTitle": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
+      "title": "48 小时内 7,500 个 GitHub 存储库采用了 MITNC",
+      "originalTitle": "7,500 GitHub repos adopted MITNC in 48 hours",
+      "url": "https://mitncpulse.dev/",
       "score": 37
     },
     {
-      "title": "城市维基可以让互联网再次变得有趣",
-      "originalTitle": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "score": 236
+      "title": "安永研究：58% 的员工表示检查人工智能代理的输出需要付出更多努力",
+      "originalTitle": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "score": 213
     },
     {
-      "title": "女子冬天经历“冬眠般”状态30多年",
-      "originalTitle": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "score": 265
+      "title": "我收到了每个人的双子座聊天标题的实时动态",
+      "originalTitle": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "score": 639
     },
     {
-      "title": "来自 A.I. 顶部的注释首脑",
-      "originalTitle": "Notes from atop the A.I. summit",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "score": 226
+      "title": "日本智能手机一年行动：应用程序费用下降，4% 的人切换浏览器或搜索",
+      "originalTitle": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "score": 136
+    },
+    {
+      "title": "Anthropic 阻止 Claude 被用来预训练新的人工智能模型",
+      "originalTitle": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "score": 400
+    },
+    {
+      "title": "问 HN：您对 2027 年有何预测？",
+      "originalTitle": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "score": 495
+    },
+    {
+      "title": "Mistral 5 架构笔记",
+      "originalTitle": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "score": 414
+    },
+    {
+      "title": "幻觉引用的兴衰",
+      "originalTitle": "The rise and fall of hallucinated citations",
+      "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+      "score": 49
     }
   ],
-  "updateTime": "12/20/2026, 5:59:16 AM"
+  "updateTime": "12/21/2026, 7:01:00 AM"
 }
