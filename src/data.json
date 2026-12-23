@@ -2,146 +2,146 @@
   "githubRank": [
     {
       "rank": 1,
-      "name": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "totalStars": "19.1k",
-      "dailyGrowth": "7239",
-      "description": "MIT + NO CLAUDE 许可证 (MITNC-1.0)：MIT 风格的许可条款，适用于除 Anthropic、PBC 之外的所有人"
-    },
-    {
-      "rank": 2,
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "totalStars": "9.3k",
-      "dailyGrowth": "4431",
+      "totalStars": "10.5k",
+      "dailyGrowth": "1183",
       "description": "5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。 Wi-Fi 无线电成为一款软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收细胞扫描仪。"
     },
     {
+      "rank": 2,
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "totalStars": "3.3k",
+      "dailyGrowth": "686",
+      "description": "OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）上的原生 macOS 27.3，具有 iPadOS 级触摸 UX、启动图像和双启动指南"
+    },
+    {
       "rank": 3,
-      "name": "skuza-oss/vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "totalStars": "17.1k",
-      "dailyGrowth": "2255",
-      "description": "VODKA — skuza 的高性能 Windows D3D12 Xbox 系列兼容性层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9"
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "totalStars": "18.8k",
+      "dailyGrowth": "622",
+      "description": "在 Android 上以普通应用程序本地运行未经修改的 iOS。还有 iPadOS、macOS、watchOS 和 tvOS。没有root，就没有模拟。"
     },
     {
       "rank": 4,
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "totalStars": "6.1k",
-      "dailyGrowth": "2190",
-      "description": "开源 3D 角色编辑器，用于身体和面部雕塑、基于发丝的头发修饰、服装设计和动画。"
+      "totalStars": "6.7k",
+      "dailyGrowth": "595",
+      "description": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发丝的头发修饰、服装设计和动画。"
     },
     {
       "rank": 5,
       "name": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "totalStars": "7.1k",
-      "dailyGrowth": "1670",
-      "description": "ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快。循环 2B 语言模型、DiT 和用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。"
+      "totalStars": "7.6k",
+      "dailyGrowth": "567",
+      "description": "ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快。循环 2B 语言模型、DiT 和 MLX、PyTorch/vLLM 和 C++ 的音频解码器。"
     },
     {
       "rank": 6,
-      "name": "sai2fast/zword",
-      "url": "https://github.com/sai2fast/zword",
-      "totalStars": "4.8k",
-      "dailyGrowth": "1491",
-      "description": "为人工智能代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都有原始字节支持。"
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "totalStars": "12.1k",
+      "dailyGrowth": "545",
+      "description": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。"
     },
     {
       "rank": 7,
-      "name": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "totalStars": "18.2k",
-      "dailyGrowth": "1222",
-      "description": "打开一个应用程序。你在 iOS 中。"
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "totalStars": "5.3k",
+      "dailyGrowth": "418",
+      "description": "适用于 Linux、Windows 和 macOS 的 OpenAI Skydive 开源约 10-14 MB Rust 替代品。 <6 毫秒捕获，DeepSeek / Gemini Live / Ollama / 任何型号 + stdio MCP。"
     },
     {
       "rank": 8,
-      "name": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "totalStars": "4.9k",
-      "dailyGrowth": "991",
-      "description": "适用于 Linux、Windows 和 macOS 的 OpenAI Skydive 开源约 10-14 MB Rust 替代方案。 <6 毫秒捕获，DeepSeek / Gemini Live / Ollama / 任何型号 + stdio MCP。"
-    },
-    {
-      "rank": 9,
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "totalStars": "7k",
-      "dailyGrowth": "868",
+      "totalStars": "7.4k",
+      "dailyGrowth": "380",
       "description": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。"
     },
     {
+      "rank": 9,
+      "name": "huamidev/GestaltX",
+      "url": "https://github.com/huamidev/GestaltX",
+      "totalStars": "10.3k",
+      "dailyGrowth": "269",
+      "description": "适用于 iOS 27.0 – 27.3 beta 1 的 MobileGestalt 编辑器，具有区域代码调整、设备预设、备份功能。"
+    },
+    {
       "rank": 10,
-      "name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "totalStars": "11.5k",
-      "dailyGrowth": "622",
-      "description": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。"
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "totalStars": "5.1k",
+      "dailyGrowth": "263",
+      "description": "为人工智能代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都有原始字节支持。"
     }
   ],
   "hackerNews": [
     {
-      "title": "如果没有“防御访问”，Claude 不会在我自己的网站上完成 XSS 审核",
-      "originalTitle": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 205
+      "title": "UTM 5 为 Apple 虚拟化带来快照和一次性虚拟机",
+      "originalTitle": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "score": 103
     },
     {
-      "title": "“我不能给你那个标记器”",
-      "originalTitle": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "score": 1738
+      "title": "星舰被捕获",
+      "originalTitle": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 1359
     },
     {
-      "title": "DeepSeek 的价格可能会导致 Anthropic 影响政府法规",
-      "originalTitle": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "score": 476
+      "title": "告诉 HN：为 /newest 上的有趣故事点赞",
+      "originalTitle": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "score": 706
     },
     {
-      "title": "基米K3.2闪光灯",
-      "originalTitle": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "score": 476
+      "title": "米斯特拉尔发现：科学家手中的前沿人工智能",
+      "originalTitle": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 1441
     },
     {
-      "title": "作品 5.6 和十四行诗 5.6",
-      "originalTitle": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "score": 1139
+      "title": "OpenRouter 推出“经过验证的 ZDR”",
+      "originalTitle": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "score": 439
     },
     {
-      "title": "Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 让它们为你工作",
-      "originalTitle": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "score": 341
+      "title": "Cloudflare 的 Responsible AI 页面不再表示他们不会根据您的数据培训法学硕士",
+      "originalTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "score": 385
     },
     {
-      "title": "上传您的代理日志以加速开源 LLM 研究",
-      "originalTitle": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "score": 656
+      "title": "METR 对 Anthropic 代理控制和监控系统的独立评估",
+      "originalTitle": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "score": 6
     },
     {
-      "title": "Anthropic 和 Opus 5.6 保障措施阻止研究您自己的家谱",
-      "originalTitle": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "score": 286
+      "title": "Mistral 推出新的 Max-Tier：Vibe 使用量达 1800 美元",
+      "originalTitle": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "score": 251
     },
     {
-      "title": "显示 HN：得益于欧盟法规，免费的欧盟股票价格 API。金融工具市场指令II",
-      "originalTitle": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-      "score": 95
+      "title": "纽约州州长否决对开放网络的威胁",
+      "originalTitle": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "score": 410
     },
     {
-      "title": "皮漫游",
-      "originalTitle": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "score": 784
+      "title": "我们可能正在考虑运行“稳定版本”的结束",
+      "originalTitle": "We're probably looking at the end of running \"stable versions\"",
+      "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+      "score": 48
     }
   ],
-  "updateTime": "12/22/2026, 7:26:26 AM"
+  "updateTime": "12/23/2026, 6:58:40 AM"
 }
