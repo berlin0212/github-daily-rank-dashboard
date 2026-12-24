@@ -2,6 +2,14 @@
   "githubRank": [
     {
       "rank": 1,
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "totalStars": "6.6k",
+      "dailyGrowth": "3786",
+      "description": "一种用于构建任何东西的快速语言。"
+    },
+    {
+      "rank": 2,
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
       "totalStars": "10.5k",
@@ -9,7 +17,31 @@
       "description": "5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。 Wi-Fi 无线电成为一款软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收细胞扫描仪。"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "totalStars": "6k",
+      "dailyGrowth": "949",
+      "description": "为人工智能代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都有原始字节支持。"
+    },
+    {
+      "rank": 4,
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "totalStars": "3.5k",
+      "dailyGrowth": "824",
+      "description": "为设计师和开发人员精心策划的真实世界 UI 交互、运动模式和设计指南合集。"
+    },
+    {
+      "rank": 5,
+      "name": "huamidev/GestaltX",
+      "url": "https://github.com/huamidev/GestaltX",
+      "totalStars": "11k",
+      "dailyGrowth": "695",
+      "description": "适用于 iOS 27.0 – 27.3 beta 1 的 MobileGestalt 编辑器，具有区域代码调整、设备预设、备份功能。"
+    },
+    {
+      "rank": 6,
       "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "totalStars": "3.3k",
@@ -17,7 +49,7 @@
       "description": "OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）上的原生 macOS 27.3，具有 iPadOS 级触摸 UX、启动图像和双启动指南"
     },
     {
-      "rank": 3,
+      "rank": 7,
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
       "totalStars": "18.8k",
@@ -25,15 +57,7 @@
       "description": "在 Android 上以普通应用程序本地运行未经修改的 iOS。还有 iPadOS、macOS、watchOS 和 tvOS。没有root，就没有模拟。"
     },
     {
-      "rank": 4,
-      "name": "azakhary/humanoit",
-      "url": "https://github.com/azakhary/humanoit",
-      "totalStars": "6.7k",
-      "dailyGrowth": "595",
-      "description": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发丝的头发修饰、服装设计和动画。"
-    },
-    {
-      "rank": 5,
+      "rank": 8,
       "name": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "totalStars": "7.6k",
@@ -41,107 +65,83 @@
       "description": "ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快。循环 2B 语言模型、DiT 和 MLX、PyTorch/vLLM 和 C++ 的音频解码器。"
     },
     {
-      "rank": 6,
-      "name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "totalStars": "12.1k",
-      "dailyGrowth": "545",
-      "description": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。"
-    },
-    {
-      "rank": 7,
+      "rank": 9,
       "name": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
-      "totalStars": "5.3k",
-      "dailyGrowth": "418",
-      "description": "适用于 Linux、Windows 和 macOS 的 OpenAI Skydive 开源约 10-14 MB Rust 替代品。 <6 毫秒捕获，DeepSeek / Gemini Live / Ollama / 任何型号 + stdio MCP。"
-    },
-    {
-      "rank": 8,
-      "name": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "totalStars": "7.4k",
-      "dailyGrowth": "380",
-      "description": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。"
-    },
-    {
-      "rank": 9,
-      "name": "huamidev/GestaltX",
-      "url": "https://github.com/huamidev/GestaltX",
-      "totalStars": "10.3k",
-      "dailyGrowth": "269",
-      "description": "适用于 iOS 27.0 – 27.3 beta 1 的 MobileGestalt 编辑器，具有区域代码调整、设备预设、备份功能。"
+      "totalStars": "5.8k",
+      "dailyGrowth": "462",
+      "description": "适用于 Linux、macOS 和 Windows 的 OpenAI Skydive (~14-17 MB) 的原生 Rust 替代品。 <6 毫秒捕获、即时接管、零遥测、DeepSeek/Ollama/任何型号 + MCP。"
     },
     {
       "rank": 10,
-      "name": "sai2fast/zword",
-      "url": "https://github.com/sai2fast/zword",
-      "totalStars": "5.1k",
-      "dailyGrowth": "263",
-      "description": "为人工智能代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都有原始字节支持。"
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "totalStars": "7.2k",
+      "dailyGrowth": "435",
+      "description": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发丝的头发修饰、服装设计和动画。"
     }
   ],
   "hackerNews": [
     {
-      "title": "UTM 5 为 Apple 虚拟化带来快照和一次性虚拟机",
-      "originalTitle": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "score": 103
+      "title": "Neutrino-2：4.8 GB 中的 Frontier 26B 推理",
+      "originalTitle": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "score": 65
     },
     {
-      "title": "星舰被捕获",
-      "originalTitle": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "score": 1359
+      "title": "谢维提卡",
+      "originalTitle": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 1046
     },
     {
-      "title": "告诉 HN：为 /newest 上的有趣故事点赞",
-      "originalTitle": "Tell HN: Upvote interesting stories on /newest",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "score": 706
+      "title": "我们正在进入软件奇点",
+      "originalTitle": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "score": 624
     },
     {
-      "title": "米斯特拉尔发现：科学家手中的前沿人工智能",
-      "originalTitle": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1441
+      "title": "PalmPilot 是一个软件仙境——无需应用程序商店",
+      "originalTitle": "The PalmPilot was a software wonderland–no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "score": 106
     },
     {
-      "title": "OpenRouter 推出“经过验证的 ZDR”",
-      "originalTitle": "OpenRouter Introduces \"Verified ZDR\"",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 439
+      "title": "Neon 与 Opus：我们测量了基准无法告诉您的内容",
+      "originalTitle": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "score": 264
     },
     {
-      "title": "Cloudflare 的 Responsible AI 页面不再表示他们不会根据您的数据培训法学硕士",
-      "originalTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "score": 385
+      "title": "OneText (YC W23) 正在招聘一名工程主管（远程或旧金山湾区）",
+      "originalTitle": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+      "score": 1
     },
     {
-      "title": "METR 对 Anthropic 代理控制和监控系统的独立评估",
-      "originalTitle": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "score": 6
+      "title": "Opus 5.6 超过 Opus 5.5 成为最居高临下的型号",
+      "originalTitle": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "score": 395
     },
     {
-      "title": "Mistral 推出新的 Max-Tier：Vibe 使用量达 1800 美元",
-      "originalTitle": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
-      "score": 251
+      "title": "ChromaType：将语法突出显示融入字体中",
+      "originalTitle": "ChromaType: Syntax Highlighting Baked into the Font",
+      "url": "https://paulirish.github.io/chromatype/",
+      "score": 30
     },
     {
-      "title": "纽约州州长否决对开放网络的威胁",
-      "originalTitle": "New York governor vetoes threat to the open web",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "score": 410
+      "title": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪",
+      "originalTitle": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "score": 409
     },
     {
-      "title": "我们可能正在考虑运行“稳定版本”的结束",
-      "originalTitle": "We're probably looking at the end of running \"stable versions\"",
-      "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-      "score": 48
+      "title": "另一台机器的十四行诗",
+      "originalTitle": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "score": 335
     }
   ],
-  "updateTime": "12/23/2026, 6:58:40 AM"
+  "updateTime": "12/24/2026, 7:13:03 AM"
 }
