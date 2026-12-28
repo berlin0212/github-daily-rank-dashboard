@@ -1,66 +1,147 @@
 {
-  "githubRank": [],
-  "hackerNews": [
+  "githubRank": [
     {
-      "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
-      "originalTitle": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 949
+      "rank": 1,
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "totalStars": "5.8k",
+      "dailyGrowth": "3223",
+      "description": "用于 Windows 11 的栏、主面板、开始和窗口切换器，用 Rust 编写"
     },
     {
-      "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
-      "originalTitle": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "url": "https://osaidefense.org/",
-      "score": 60
+      "rank": 2,
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "totalStars": "13.4k",
+      "dailyGrowth": "1902",
+      "description": "一种用于构建任何东西的快速语言。"
     },
     {
-      "title": "用不重叠的程序花卉图案填充任意形状",
-      "originalTitle": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 186
+      "rank": 3,
+      "name": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "totalStars": "12k",
+      "dailyGrowth": "550",
+      "description": "我们正在从头开始重建和开源世界软件。"
     },
     {
-      "title": "大约 1991 年 4 月重温 Windows NT",
-      "originalTitle": "Revisiting Windows NT circa April 1991",
-      "url": "https://www.pcjs.org/blog/2026/12/21/",
-      "score": 24
+      "rank": 4,
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "totalStars": "4.3k",
+      "dailyGrowth": "457",
+      "description": "适用于 AI 代理的 3D 建模、照明和渲染引擎。一个小文件，没有依赖关系。"
     },
     {
-      "title": "Dither 是一种用于创意编码的编程语言",
-      "originalTitle": "Dither is a programming language for creative coding",
-      "url": "https://dither-lang.netlify.app/",
-      "score": 47
+      "rank": 5,
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "totalStars": "6.5k",
+      "dailyGrowth": "418",
+      "description": "适用于 Linux、macOS 和 Windows 的 OpenAI Skydive (<= 21 MiB) 的本机 Rust 替代品。 <6 毫秒捕获、即时接管、零遥测、任何型号 + MCP。"
     },
     {
-      "title": "WorldFlow – 表示空间中的大规模文本到视频生成",
-      "originalTitle": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "score": 29
+      "rank": 6,
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "totalStars": "4.9k",
+      "dailyGrowth": "386",
+      "description": "为设计师和开发人员精心策划的真实世界 UI 交互、运动模式和设计指南合集。"
     },
     {
-      "title": "告诉 HN：每个人都在建造一些东西，但没有人在使用任何东西",
-      "originalTitle": "Tell HN: Everyone is building something and no one is using anything",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 1583
+      "rank": 7,
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "totalStars": "8.8k",
+      "dailyGrowth": "334",
+      "description": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。"
     },
     {
-      "title": "Parrot – 查找无需测试任何内容即可通过的测试",
-      "originalTitle": "Parrot – Find tests that pass without testing anything",
-      "url": "https://github.com/ghassan-gaidi/parrot",
-      "score": 21
+      "rank": 8,
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "totalStars": "7.8k",
+      "dailyGrowth": "259",
+      "description": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
     },
     {
-      "title": "Show HN：ESP32 汽车仪表",
-      "originalTitle": "Show HN: An ESP32 Car Gauge",
-      "url": "https://github.com/zhengnanli/round-gauge",
-      "score": 48
+      "rank": 9,
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "totalStars": "8k",
+      "dailyGrowth": "257",
+      "description": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发丝的头发修饰、服装设计和动画。"
     },
     {
-      "title": "英国海盗广播电台 - 英国海盗广播电台档案",
-      "originalTitle": "UK Pirate Radio – Archive of British pirate radio stations",
-      "url": "https://ukpirateradio.co.uk/",
-      "score": 170
+      "rank": 10,
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "totalStars": "11.9k",
+      "dailyGrowth": "249",
+      "description": "5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。 Wi-Fi 无线电成为一款软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收细胞扫描仪。"
     }
   ],
-  "updateTime": "12/27/2026, 6:57:10 AM"
+  "hackerNews": [
+    {
+      "title": "写作引发思考",
+      "originalTitle": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "score": 262
+    },
+    {
+      "title": "Linux 上的 M4 Max：电池寿命延长至 2.8 倍",
+      "originalTitle": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "score": 416
+    },
+    {
+      "title": "拉起梯子，锁定未来",
+      "originalTitle": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "score": 1383
+    },
+    {
+      "title": "网络安全事件后亚利桑那大学系统瘫痪",
+      "originalTitle": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "score": 73
+    },
+    {
+      "title": "人类工程师确认在 Claude Desktop 中放置了木马",
+      "originalTitle": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 1072
+    },
+    {
+      "title": "适用于 Game Boy 的 FM 收音机盒",
+      "originalTitle": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "score": 63
+    },
+    {
+      "title": "Ansible Galaxy 宕机超过 24 小时，预计无法恢复",
+      "originalTitle": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "score": 133
+    },
+    {
+      "title": "问 HN：您在圣诞节假期期间要建造什么？",
+      "originalTitle": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "score": 96
+    },
+    {
+      "title": "2050 年的人工智能：三个痴迷和一个乌托邦",
+      "originalTitle": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "score": 113
+    },
+    {
+      "title": "博茨瓦纳一个 3.7B 岁的大陆核心正在改写板块构造",
+      "originalTitle": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "score": 19
+    }
+  ],
+  "updateTime": "12/28/2026, 7:53:52 AM"
 }
