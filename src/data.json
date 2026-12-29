@@ -2,146 +2,146 @@
   "githubRank": [
     {
       "rank": 1,
-      "name": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "totalStars": "5.8k",
-      "dailyGrowth": "3223",
-      "description": "用于 Windows 11 的栏、主面板、开始和窗口切换器，用 Rust 编写"
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "totalStars": "19.5k",
+      "dailyGrowth": "6151",
+      "description": "一种用于构建任何东西的快速语言。"
     },
     {
       "rank": 2,
-      "name": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "totalStars": "13.4k",
-      "dailyGrowth": "1902",
-      "description": "一种用于构建任何东西的快速语言。"
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "totalStars": "10.4k",
+      "dailyGrowth": "4665",
+      "description": "用于 Windows 11 的栏、主面板、开始和窗口切换器，用 Rust 编写"
     },
     {
       "rank": 3,
       "name": "HeyPuter/everything",
       "url": "https://github.com/HeyPuter/everything",
-      "totalStars": "12k",
-      "dailyGrowth": "550",
+      "totalStars": "16k",
+      "dailyGrowth": "4065",
       "description": "我们正在从头开始重建和开源世界软件。"
     },
     {
       "rank": 4,
-      "name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "totalStars": "4.3k",
-      "dailyGrowth": "457",
-      "description": "适用于 AI 代理的 3D 建模、照明和渲染引擎。一个小文件，没有依赖关系。"
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "totalStars": "5.6k",
+      "dailyGrowth": "2826",
+      "description": "用 Blood 编写的代码优先电影工作室"
     },
     {
       "rank": 5,
-      "name": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "totalStars": "6.5k",
-      "dailyGrowth": "418",
-      "description": "适用于 Linux、macOS 和 Windows 的 OpenAI Skydive (<= 21 MiB) 的本机 Rust 替代品。 <6 毫秒捕获、即时接管、零遥测、任何型号 + MCP。"
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "totalStars": "4.1k",
+      "dailyGrowth": "2128",
+      "description": "一款用 Blood 从头开始​​编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 在一个文件中"
     },
     {
       "rank": 6,
-      "name": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "totalStars": "4.9k",
-      "dailyGrowth": "386",
-      "description": "为设计师和开发人员精心策划的真实世界 UI 交互、运动模式和设计指南合集。"
+      "name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "totalStars": "8.7k",
+      "dailyGrowth": "1905",
+      "description": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。"
     },
     {
       "rank": 7,
-      "name": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "totalStars": "8.8k",
-      "dailyGrowth": "334",
-      "description": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。"
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "totalStars": "13.9k",
+      "dailyGrowth": "1865",
+      "description": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
     },
     {
       "rank": 8,
-      "name": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "totalStars": "7.8k",
-      "dailyGrowth": "259",
-      "description": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "totalStars": "7.6k",
+      "dailyGrowth": "1545",
+      "description": "AI 代理工具和适用于 macOS、Windows、Linux、iPhone 和 Android 上的 herdr 的 GUI 客户端"
     },
     {
       "rank": 9,
-      "name": "azakhary/humanoit",
-      "url": "https://github.com/azakhary/humanoit",
-      "totalStars": "8k",
-      "dailyGrowth": "257",
-      "description": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发丝的头发修饰、服装设计和动画。"
+      "name": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "totalStars": "12.7k",
+      "dailyGrowth": "1360",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)"
     },
     {
       "rank": 10,
-      "name": "jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "totalStars": "11.9k",
-      "dailyGrowth": "249",
-      "description": "5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。 Wi-Fi 无线电成为一款软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收细胞扫描仪。"
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "totalStars": "6k",
+      "dailyGrowth": "1043",
+      "description": "为设计师和开发人员精心策划的真实世界 UI 交互、运动模式和设计指南合集。"
     }
   ],
   "hackerNews": [
     {
-      "title": "写作引发思考",
-      "originalTitle": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 262
+      "title": "删除 Claude 的欺诈预防测试",
+      "originalTitle": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "score": 454
     },
     {
-      "title": "Linux 上的 M4 Max：电池寿命延长至 2.8 倍",
-      "originalTitle": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 416
+      "title": "用于未经审查模型的 OpenRouter",
+      "originalTitle": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "score": 176
     },
     {
-      "title": "拉起梯子，锁定未来",
-      "originalTitle": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1383
+      "title": "使用 Three.js 进行粘土动画",
+      "originalTitle": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "score": 792
     },
     {
-      "title": "网络安全事件后亚利桑那大学系统瘫痪",
-      "originalTitle": "University of Arizona Systems Down After Cybersecurity Incident",
-      "url": "https://it.arizona.edu/incident",
-      "score": 73
+      "title": "rm -rf /usr (2011)",
+      "originalTitle": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "score": 55
     },
     {
-      "title": "人类工程师确认在 Claude Desktop 中放置了木马",
-      "originalTitle": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 1072
+      "title": "人道",
+      "originalTitle": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "score": 183
     },
     {
-      "title": "适用于 Game Boy 的 FM 收音机盒",
-      "originalTitle": "FM Radio Cartridge for Game Boy",
-      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "score": 63
+      "title": "DeepSeek 工程师的思维",
+      "originalTitle": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "score": 520
     },
     {
-      "title": "Ansible Galaxy 宕机超过 24 小时，预计无法恢复",
-      "originalTitle": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
-      "score": 133
+      "title": "2027 年什么将进入公共领域？",
+      "originalTitle": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "score": 426
     },
     {
-      "title": "问 HN：您在圣诞节假期期间要建造什么？",
-      "originalTitle": "Ask HN: What are you building in your Christmas holidays?",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "score": 96
+      "title": "NetBSD：拒绝退休的操作系统",
+      "originalTitle": "NetBSD: The operating system that refuses to retire",
+      "url": "https://yespress.io/netbsd",
+      "score": 62
     },
     {
-      "title": "2050 年的人工智能：三个痴迷和一个乌托邦",
-      "originalTitle": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "score": 113
+      "title": "Ansible 官方注册表遭到严重破坏",
+      "originalTitle": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "score": 542
     },
     {
-      "title": "博茨瓦纳一个 3.7B 岁的大陆核心正在改写板块构造",
-      "originalTitle": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "score": 19
+      "title": "38 年后恢复莫里斯蠕虫原始源代码",
+      "originalTitle": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "score": 194
     }
   ],
-  "updateTime": "12/28/2026, 7:53:52 AM"
+  "updateTime": "12/29/2026, 7:58:51 AM"
 }
