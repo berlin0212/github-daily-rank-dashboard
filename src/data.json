@@ -2,146 +2,146 @@
   "githubRank": [
     {
       "rank": 1,
-      "name": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "totalStars": "19.5k",
-      "dailyGrowth": "6151",
-      "description": "一种用于构建任何东西的快速语言。"
-    },
-    {
-      "rank": 2,
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "totalStars": "10.4k",
-      "dailyGrowth": "4665",
+      "totalStars": "11.9k",
+      "dailyGrowth": "1434",
       "description": "用于 Windows 11 的栏、主面板、开始和窗口切换器，用 Rust 编写"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "name": "HeyPuter/everything",
       "url": "https://github.com/HeyPuter/everything",
-      "totalStars": "16k",
-      "dailyGrowth": "4065",
+      "totalStars": "17.1k",
+      "dailyGrowth": "1114",
       "description": "我们正在从头开始重建和开源世界软件。"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "totalStars": "5.6k",
-      "dailyGrowth": "2826",
+      "totalStars": "6.7k",
+      "dailyGrowth": "1078",
       "description": "用 Blood 编写的代码优先电影工作室"
+    },
+    {
+      "rank": 4,
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "totalStars": "3.5k",
+      "dailyGrowth": "856",
+      "description": "2026 年 AI 伴侣、NSFW 聊天、AI 图像和 AI 视频生成平台的评论和比较。探索功能、定价、输出质量、隐私控制和限制，以找到合适的服务。完整指南：https://aicompaniondesk.com/"
     },
     {
       "rank": 5,
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "totalStars": "4.1k",
-      "dailyGrowth": "2128",
+      "totalStars": "4.8k",
+      "dailyGrowth": "707",
       "description": "一款用 Blood 从头开始​​编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 在一个文件中"
     },
     {
       "rank": 6,
-      "name": "sergebulaev/linkedin-skills",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "totalStars": "8.7k",
-      "dailyGrowth": "1905",
-      "description": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。"
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "totalStars": "3.1k",
+      "dailyGrowth": "627",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
     },
     {
       "rank": 7,
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "totalStars": "13.9k",
-      "dailyGrowth": "1865",
-      "description": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
+      "name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "totalStars": "9.4k",
+      "dailyGrowth": "624",
+      "description": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。"
     },
     {
       "rank": 8,
-      "name": "yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "totalStars": "7.6k",
-      "dailyGrowth": "1545",
-      "description": "AI 代理工具和适用于 macOS、Windows、Linux、iPhone 和 Android 上的 herdr 的 GUI 客户端"
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "totalStars": "14.3k",
+      "dailyGrowth": "415",
+      "description": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
     },
     {
       "rank": 9,
-      "name": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "totalStars": "12.7k",
-      "dailyGrowth": "1360",
-      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)"
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "totalStars": "6.4k",
+      "dailyGrowth": "379",
+      "description": "为设计师和开发人员精心策划的真实世界 UI 交互、运动模式和设计指南合集。"
     },
     {
       "rank": 10,
-      "name": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "totalStars": "6k",
-      "dailyGrowth": "1043",
-      "description": "为设计师和开发人员精心策划的真实世界 UI 交互、运动模式和设计指南合集。"
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "totalStars": "8k",
+      "dailyGrowth": "379",
+      "description": "AI 代理工具和适用于 macOS、Windows、Linux、iPhone 和 Android 上的 herdr 的 GUI 客户端"
     }
   ],
   "hackerNews": [
     {
-      "title": "删除 Claude 的欺诈预防测试",
-      "originalTitle": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 454
+      "title": "一个 26 年的 glibc bug 让你无需密码即可获得 root 权限",
+      "originalTitle": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "score": 1037
     },
     {
-      "title": "用于未经审查模型的 OpenRouter",
-      "originalTitle": "OpenRouter for Uncensored Models",
-      "url": "https://openuncensored.com",
-      "score": 176
+      "title": "问 HN：最好的简短但信息密集的书籍？",
+      "originalTitle": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "score": 511
     },
     {
-      "title": "使用 Three.js 进行粘土动画",
-      "originalTitle": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation",
-      "score": 792
+      "title": "用代码击败神经网络",
+      "originalTitle": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "score": 32
     },
     {
-      "title": "rm -rf /usr (2011)",
-      "originalTitle": "rm -rf /usr (2011)",
-      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "score": 55
+      "title": "祝 Krebsonsecurity.com 17 岁生日快乐",
+      "originalTitle": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "score": 245
     },
     {
-      "title": "人道",
-      "originalTitle": "Humane",
-      "url": "https://www.yanirnulman.com/humane",
-      "score": 183
+      "title": "问 HN：现在编码测试需要全磁盘访问正常吗？",
+      "originalTitle": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "score": 10
     },
     {
-      "title": "DeepSeek 工程师的思维",
-      "originalTitle": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 520
+      "title": "Claude Opus 5.6 因其自身的道德判断而默默破坏项目",
+      "originalTitle": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "score": 244
     },
     {
-      "title": "2027 年什么将进入公共领域？",
-      "originalTitle": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "score": 426
+      "title": "欧洲的电力，实时",
+      "originalTitle": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "score": 676
     },
     {
-      "title": "NetBSD：拒绝退休的操作系统",
-      "originalTitle": "NetBSD: The operating system that refuses to retire",
-      "url": "https://yespress.io/netbsd",
-      "score": 62
+      "title": "二维码背后的日本工程师从与父亲的围棋棋盘游戏中汲取灵感",
+      "originalTitle": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "score": 282
     },
     {
-      "title": "Ansible 官方注册表遭到严重破坏",
-      "originalTitle": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "score": 542
+      "title": "下一波软件创新将来自于层层剥离",
+      "originalTitle": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "score": 232
     },
     {
-      "title": "38 年后恢复莫里斯蠕虫原始源代码",
-      "originalTitle": "The recovery of the Morris Worm's original source code, after 38 years",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "score": 194
+      "title": "为什么每个人都制作同样的游戏？",
+      "originalTitle": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "score": 495
     }
   ],
-  "updateTime": "12/29/2026, 7:58:51 AM"
+  "updateTime": "12/30/2026, 7:45:32 AM"
 }
