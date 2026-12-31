@@ -2,146 +2,146 @@
   "githubRank": [
     {
       "rank": 1,
-      "name": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "totalStars": "11.9k",
-      "dailyGrowth": "1434",
-      "description": "用于 Windows 11 的栏、主面板、开始和窗口切换器，用 Rust 编写"
-    },
-    {
-      "rank": 2,
       "name": "HeyPuter/everything",
       "url": "https://github.com/HeyPuter/everything",
-      "totalStars": "17.1k",
-      "dailyGrowth": "1114",
+      "totalStars": "18.7k",
+      "dailyGrowth": "1587",
       "description": "我们正在从头开始重建和开源世界软件。"
     },
     {
+      "rank": 2,
+      "name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "totalStars": "3.5k",
+      "dailyGrowth": "1324",
+      "description": "50 MB RAM 中的完整 Android 模拟器。在 Windows、Linux 和浏览器中在一个进程中运行 Android 11 应用程序，无需虚拟机。"
+    },
+    {
       "rank": 3,
-      "name": "anomalyco/bloodshot",
-      "url": "https://github.com/anomalyco/bloodshot",
-      "totalStars": "6.7k",
-      "dailyGrowth": "1078",
-      "description": "用 Blood 编写的代码优先电影工作室"
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "totalStars": "13.1k",
+      "dailyGrowth": "1198",
+      "description": "用于 Windows 11 的栏、主面板、开始和窗口切换器，用 Rust 编写"
     },
     {
       "rank": 4,
-      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
-      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-      "totalStars": "3.5k",
-      "dailyGrowth": "856",
-      "description": "2026 年 AI 伴侣、NSFW 聊天、AI 图像和 AI 视频生成平台的评论和比较。探索功能、定价、输出质量、隐私控制和限制，以找到合适的服务。完整指南：https://aicompaniondesk.com/"
+      "name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "totalStars": "3.2k",
+      "dailyGrowth": "868",
+      "description": "无需虚拟机即可在 Android 上运行 Windows 程序：原生 ARM64、x64 和带有 Windows 自己的转换器的 32 位 x86。用户模式 ​​NT 内核。"
     },
     {
       "rank": 5,
-      "name": "context-dot-dev/blood-browser",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "totalStars": "4.8k",
-      "dailyGrowth": "707",
-      "description": "一款用 Blood 从头开始​​编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 在一个文件中"
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "totalStars": "7.6k",
+      "dailyGrowth": "854",
+      "description": "用 Blood 编写的代码优先电影工作室"
     },
     {
       "rank": 6,
-      "name": "LiteLoaderCC/LiteloaderCC",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "totalStars": "3.1k",
-      "dailyGrowth": "627",
-      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "totalStars": "5.4k",
+      "dailyGrowth": "594",
+      "description": "一款用 Blood 从头开始​​编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 在一个文件中"
     },
     {
       "rank": 7,
-      "name": "sergebulaev/linkedin-skills",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "totalStars": "9.4k",
-      "dailyGrowth": "624",
-      "description": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。"
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "totalStars": "5.2k",
+      "dailyGrowth": "356",
+      "description": "适用于 AI 代理的 3D 建模、照明和渲染引擎。一个小文件，没有依赖关系。"
     },
     {
       "rank": 8,
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "totalStars": "14.3k",
-      "dailyGrowth": "415",
-      "description": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
+      "name": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "totalStars": "13.3k",
+      "dailyGrowth": "296",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)"
     },
     {
       "rank": 9,
-      "name": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "totalStars": "6.4k",
-      "dailyGrowth": "379",
-      "description": "为设计师和开发人员精心策划的真实世界 UI 交互、运动模式和设计指南合集。"
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "totalStars": "14.6k",
+      "dailyGrowth": "277",
+      "description": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
     },
     {
       "rank": 10,
-      "name": "yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "totalStars": "8k",
-      "dailyGrowth": "379",
-      "description": "AI 代理工具和适用于 macOS、Windows、Linux、iPhone 和 Android 上的 herdr 的 GUI 客户端"
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "totalStars": "3.3k",
+      "dailyGrowth": "271",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
     }
   ],
   "hackerNews": [
     {
-      "title": "一个 26 年的 glibc bug 让你无需密码即可获得 root 权限",
-      "originalTitle": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 1037
+      "title": "密码算法转换",
+      "originalTitle": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "score": 527
     },
     {
-      "title": "问 HN：最好的简短但信息密集的书籍？",
-      "originalTitle": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "score": 511
+      "title": "Ladybird 现在可用于 Windows",
+      "originalTitle": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "score": 1092
     },
     {
-      "title": "用代码击败神经网络",
-      "originalTitle": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "score": 32
+      "title": "法学硕士如何运作，直观且直观的指南",
+      "originalTitle": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "score": 953
     },
     {
-      "title": "祝 Krebsonsecurity.com 17 岁生日快乐",
-      "originalTitle": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "score": 245
+      "title": "请使用电脑",
+      "originalTitle": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "score": 163
     },
     {
-      "title": "问 HN：现在编码测试需要全磁盘访问正常吗？",
-      "originalTitle": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "url": "https://news.ycombinator.com/item?id=51090202",
-      "score": 10
+      "title": "Shrooms.md – 为您的代理人提供消遣性毒品",
+      "originalTitle": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "score": 518
     },
     {
-      "title": "Claude Opus 5.6 因其自身的道德判断而默默破坏项目",
-      "originalTitle": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "score": 244
+      "title": "深入 USB-C 兔子洞",
+      "originalTitle": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "score": 401
     },
     {
-      "title": "欧洲的电力，实时",
-      "originalTitle": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "score": 676
+      "title": "为什么我爱朱莉娅",
+      "originalTitle": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "score": 140
     },
     {
-      "title": "二维码背后的日本工程师从与父亲的围棋棋盘游戏中汲取灵感",
-      "originalTitle": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "score": 282
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "originalTitle": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "score": 159
     },
     {
-      "title": "下一波软件创新将来自于层层剥离",
-      "originalTitle": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "score": 232
+      "title": "卡片分离器隐藏在图标内作为不可见的 1px 图像",
+      "originalTitle": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "score": 103
     },
     {
-      "title": "为什么每个人都制作同样的游戏？",
-      "originalTitle": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "score": 495
+      "title": "现在蔬菜的营养价值比60年前低一半？",
+      "originalTitle": "Vegetables are now half as nutritious than 60 years ago?",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "score": 341
     }
   ],
-  "updateTime": "12/30/2026, 7:45:32 AM"
+  "updateTime": "12/31/2026, 7:48:24 AM"
 }
