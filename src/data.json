@@ -2,146 +2,146 @@
   "githubRank": [
     {
       "rank": 1,
-      "name": "HeyPuter/everything",
-      "url": "https://github.com/HeyPuter/everything",
-      "totalStars": "18.7k",
-      "dailyGrowth": "1587",
-      "description": "我们正在从头开始重建和开源世界软件。"
-    },
-    {
-      "rank": 2,
-      "name": "zhinea/tinydroid",
-      "url": "https://github.com/zhinea/tinydroid",
-      "totalStars": "3.5k",
-      "dailyGrowth": "1324",
-      "description": "50 MB RAM 中的完整 Android 模拟器。在 Windows、Linux 和浏览器中在一个进程中运行 Android 11 应用程序，无需虚拟机。"
-    },
-    {
-      "rank": 3,
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "totalStars": "13.1k",
-      "dailyGrowth": "1198",
+      "totalStars": "15.2k",
+      "dailyGrowth": "2112",
       "description": "用于 Windows 11 的栏、主面板、开始和窗口切换器，用 Rust 编写"
     },
     {
-      "rank": 4,
+      "rank": 2,
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "totalStars": "3.2k",
-      "dailyGrowth": "868",
+      "totalStars": "5.1k",
+      "dailyGrowth": "1868",
       "description": "无需虚拟机即可在 Android 上运行 Windows 程序：原生 ARM64、x64 和带有 Windows 自己的转换器的 32 位 x86。用户模式 ​​NT 内核。"
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "totalStars": "5.2k",
+      "dailyGrowth": "1702",
+      "description": "50 MB RAM 中的完整 Android 模拟器。在 Windows、Linux 和浏览器中在一个进程中运行 Android 11 应用程序，无需虚拟机。"
+    },
+    {
+      "rank": 4,
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "totalStars": "7.6k",
-      "dailyGrowth": "854",
+      "totalStars": "9k",
+      "dailyGrowth": "1386",
       "description": "用 Blood 编写的代码优先电影工作室"
     },
     {
+      "rank": 5,
+      "name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "totalStars": "5.1k",
+      "dailyGrowth": "1268",
+      "description": "像素艺术，解决了。具有动态照明。适用于任何游戏引擎的 AI 代理技能和 Python 工具包，具有 Godot 中的实时 3D 光照和天气。"
+    },
+    {
       "rank": 6,
-      "name": "context-dot-dev/blood-browser",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "totalStars": "5.4k",
-      "dailyGrowth": "594",
-      "description": "一款用 Blood 从头开始​​编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 在一个文件中"
+      "name": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "totalStars": "19.6k",
+      "dailyGrowth": "849",
+      "description": "我们正在从头开始重建和开源世界软件。"
     },
     {
       "rank": 7,
-      "name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "totalStars": "5.2k",
-      "dailyGrowth": "356",
-      "description": "适用于 AI 代理的 3D 建模、照明和渲染引擎。一个小文件，没有依赖关系。"
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "totalStars": "6.3k",
+      "dailyGrowth": "829",
+      "description": "一款用 Blood 从头开始​​编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 在一个文件中"
     },
     {
       "rank": 8,
-      "name": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "totalStars": "13.3k",
-      "dailyGrowth": "296",
-      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)"
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "totalStars": "9.2k",
+      "dailyGrowth": "740",
+      "description": "ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快。循环 2B 语言模型、DiT 和 MLX、PyTorch/vLLM 和 C++ 的音频解码器。"
     },
     {
       "rank": 9,
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "totalStars": "14.6k",
-      "dailyGrowth": "277",
-      "description": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
+      "name": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "totalStars": "3.1k",
+      "dailyGrowth": "673",
+      "description": ""
     },
     {
       "rank": 10,
-      "name": "LiteLoaderCC/LiteloaderCC",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "totalStars": "3.3k",
-      "dailyGrowth": "271",
-      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
+      "name": "cloudflare/computer",
+      "url": "https://github.com/cloudflare/computer",
+      "totalStars": "10.7k",
+      "dailyGrowth": "653",
+      "description": "给你的代理人一台电脑👾"
     }
   ],
   "hackerNews": [
     {
-      "title": "最后一个架子——安娜档案去中心化项目",
-      "originalTitle": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "score": 345
+      "title": "斯图尔特·布兰德去世",
+      "originalTitle": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "score": 405
     },
     {
-      "title": "River-1-Base：2.66T参数开放重量模型",
-      "originalTitle": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "score": 801
+      "title": "《星际争霸：幽灵》完整游戏已恢复（大部分）",
+      "originalTitle": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "score": 114
     },
     {
-      "title": "陶氏向密西西比河倾倒了创纪录数量的可能致癌毒素",
-      "originalTitle": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "score": 59
+      "title": "询问 HN：您使用哪些工具来避免 AI 锁定？",
+      "originalTitle": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "score": 478
     },
     {
-      "title": "鱿鱼揭示了复杂神经系统的不同进化路线",
-      "originalTitle": "Squid reveal a different evolutionary route to complex nervous systems",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "score": 74
+      "title": "法学硕士 2026 年：循环工具年",
+      "originalTitle": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 192
     },
     {
-      "title": "亚利桑那州发现另一只美洲虎，为美国物种带来希望",
-      "originalTitle": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "score": 39
+      "title": "血语言：比适当的基准更多的汗水和泪水",
+      "originalTitle": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "score": 31
     },
     {
-      "title": "幸福就在无聊的另一边",
-      "originalTitle": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "score": 84
+      "title": "3D 打印：我们如何打印自己的服务器部件",
+      "originalTitle": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "score": 55
     },
     {
-      "title": "克劳德·西夫特 灯塔证据",
-      "originalTitle": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 859
+      "title": "格子.3",
+      "originalTitle": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 780
     },
     {
-      "title": "“读克尔凯郭尔。还有弗卢什。”",
-      "originalTitle": "\"Read Kierkegaard. and Flush.\"",
-      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
-      "score": 12
+      "title": "Vim 缺陷允许 Linux、macOS 打开文件时执行命令",
+      "originalTitle": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "score": 220
     },
     {
-      "title": "Optimus Gen 3 踢足球 [视频]",
-      "originalTitle": "Optimus Gen 3 plays soccer [video]",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "score": 95
+      "title": "Show HN：OoOpsie – 无序管道模拟器和交互式浏览器",
+      "originalTitle": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "score": 223
     },
     {
-      "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析",
-      "originalTitle": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "score": 7
+      "title": "Givaudan Sense Color 的致命失控反应和爆炸 [pdf]",
+      "originalTitle": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "score": 32
     }
   ],
-  "updateTime": "1/1/2027, 7:58:57 AM"
+  "updateTime": "1/2/2027, 7:37:45 AM"
 }
